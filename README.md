@@ -21,8 +21,8 @@ See [baseline/README.md](baseline/README.md) for details and open questions.
 1. Go to https://colab.research.google.com and choose **File > Open notebook > GitHub**.
 2. Tick **Include private repos** (authorize Colab with GitHub the first time), search for
    `dispather`, and open `notebooks/colab_baseline.ipynb`.
-   Or open directly: `https://colab.research.google.com/github/<your-username>/dispather/blob/main/notebooks/colab_baseline.ipynb`
-3. In cell 1 set `GH_USER` to your GitHub username, then **Runtime > Run all**.
+   Or open directly: `https://colab.research.google.com/github/ritsukye/dispather/blob/main/notebooks/colab_baseline.ipynb`
+3. In the notebook, **Runtime > Run all**.
    Since the repo is private, cell 1 will ask for a GitHub token to clone it
    (make a fine-grained, read-only token for this repo at https://github.com/settings/tokens).
 4. To save notebook changes: **File > Save a copy in GitHub**.

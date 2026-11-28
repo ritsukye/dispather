@@ -19,3 +19,8 @@ Guesses to revisit:
   a dispatch protocol.
 - Decision threshold is 0.5 for every label, not tuned.
 - See baseline_report.md for results.
+
+Note (2026-11-28): re-running on scikit-learn 1.8 gives slightly different
+grouped-CV numbers than the committed report (e.g. police F1 0.23 vs 0.41)
+because GroupKFold assigns groups to folds differently across versions.
+Section A is unchanged; overall micro F1 stays about 0.55.
