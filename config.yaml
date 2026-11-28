@@ -1,0 +1,19 @@
+# Dispather data config. Real calls and labels are NEVER committed to git.
+
+datasets:
+  # Real 911 calls (518). Hand-labelled; used as the TEST set only.
+  real_calls:
+    hf_name: spikecodes/911-call-transcripts
+  # AI-generated practice calls used for TRAINING. Small files may be committed.
+  synthetic:
+    path: baseline/synthetic_transcripts.csv
+
+paths:
+  # In Colab, Google Drive is mounted at /content/drive.
+  drive_data_dir: /content/drive/MyDrive/dispather/data
+  # Local fallback (git-ignored) when not running in Colab.
+  local_data_dir: data
+  # Hand-label file, relative to the data dir.
+  labels_file: real_call_labels.csv
+
+labels: [police, social_services, fire, medical, traffic, general_update]

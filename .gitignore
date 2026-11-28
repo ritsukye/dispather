@@ -6,3 +6,6 @@ venv/
 .env
 *.pkl
 *.joblib
+
+# Real calls and hand labels: never commit (sensitive). Live in Google Drive.
+data/

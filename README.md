@@ -12,9 +12,22 @@ Text only. Everything is meant to run in Google Colab.
       train_baseline.py        trains, evaluates, writes baseline_report.md
       baseline_report.md       latest results
     notebooks/
-      colab_baseline.ipynb     clone + run the baseline in Colab
+      colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
+    config.yaml              dataset names and data paths
 
 See [baseline/README.md](baseline/README.md) for details and open questions.
+
+## Data
+
+| Data | Role | Where it lives |
+|---|---|---|
+| Real calls: [`spikecodes/911-call-transcripts`](https://huggingface.co/datasets/spikecodes/911-call-transcripts) (518) | Test set, hand-labelled | Loaded from Hugging Face with `datasets.load_dataset`, never committed |
+| Hand labels for the real calls | Test labels | Google Drive: `MyDrive/dispather/data/` |
+| Synthetic (AI-generated) calls | Training set | Small files in `baseline/` may be committed |
+
+Real calls and labels are sensitive: keep them out of git. `data/` is git-ignored,
+and `config.yaml` holds the dataset names and paths. In Colab the notebook mounts
+Google Drive and reads/writes `MyDrive/dispather/data/`.
 
 ## Run in Google Colab
 
@@ -25,7 +38,8 @@ See [baseline/README.md](baseline/README.md) for details and open questions.
 3. In the notebook, **Runtime > Run all**.
    Since the repo is private, cell 1 will ask for a GitHub token to clone it
    (make a fine-grained, read-only token for this repo at https://github.com/settings/tokens).
-4. To save notebook changes: **File > Save a copy in GitHub**.
+4. Allow Google Drive access when the Drive cell asks.
+5. To save notebook changes: **File > Save a copy in GitHub**.
 
 ## Run locally
 
