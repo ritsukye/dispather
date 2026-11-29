@@ -69,7 +69,7 @@ What you type in the labeling notebook:
 
     Labels> pm / brother shot later in call, ambulance sent
 
-The row that gets saved in `MyDrive/dispather/data/labels_<yourname>.csv`:
+The row that gets saved in `MyDrive/Fall 2026 Quarter/CSEN240 – Machine Learning/dispather/data/labels_<yourname>.csv`:
 
     call_id,labeler,police,social_services,fire,medical,traffic,general_update,unsure,notes,guide_version,labeled_at
     1,rits,1,0,0,1,0,0,0,"brother shot later in call, ambulance sent",v1,2026-11-29T07:10:00+00:00

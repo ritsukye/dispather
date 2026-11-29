@@ -37,12 +37,12 @@ See [baseline/README.md](baseline/README.md) for details and open questions.
 | Data | Role | Where it lives |
 |---|---|---|
 | Real calls: [`spikecodes/911-call-transcripts`](https://huggingface.co/datasets/spikecodes/911-call-transcripts) (518) | Test set, hand-labelled | Loaded from Hugging Face with `datasets.load_dataset`, never committed |
-| Hand labels for the real calls | Test labels | Google Drive: `MyDrive/dispather/data/` |
+| Hand labels for the real calls | Test labels | Google Drive: `MyDrive/Fall 2026 Quarter/CSEN240 – Machine Learning/dispather/data/` |
 | Synthetic (AI-generated) calls | Training set | Small files in `baseline/` may be committed |
 
 Real calls and labels are sensitive: keep them out of git. `data/` is git-ignored,
 and `config.yaml` holds the dataset names and paths. In Colab the notebook mounts
-Google Drive and reads/writes `MyDrive/dispather/data/`.
+Google Drive and reads/writes `MyDrive/Fall 2026 Quarter/CSEN240 – Machine Learning/dispather/data/`.
 
 ## Run in Google Colab
 

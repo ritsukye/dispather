@@ -11,8 +11,12 @@ datasets:
     path: baseline/synthetic_transcripts.csv
 
 paths:
-  # In Colab, Google Drive is mounted at /content/drive.
-  drive_data_dir: /content/drive/MyDrive/dispather/data
+  # In Colab, Google Drive is mounted at /content/drive and MyDrive is drive_root.
+  drive_root: /content/drive/MyDrive
+  # Your existing course folder in Drive (relative to MyDrive). The quarter and
+  # course folders must already exist; "dispather" and data/ are created if missing.
+  drive_project_folder: "Fall 2026 Quarter/CSEN240 – Machine Learning/dispather"
+  drive_data_subdir: data
   # Local fallback (git-ignored) when not running in Colab.
   local_data_dir: data
   # Hand-label files, one per person, relative to the data dir.
