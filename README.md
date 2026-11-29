@@ -1,5 +1,7 @@
 # Dispather
 
+We use multi-label Logistic Regression trained on text data (e.g., from call transcripts) to identify the primary situation to help dispatchers identify what appropriate/specialized responses are required for emergencies, whether that means social services, fire dispatchers, medical responders, road closures, or general updates.
+
 Sort 911 call transcripts by which emergency responders they matter to
 (police, social services, fire, medical, traffic, general update).
 Text only. Everything is meant to run in Google Colab.
@@ -11,9 +13,22 @@ Text only. Everything is meant to run in Google Colab.
       synthetic_transcripts.csv  2,000 synthetic calls
       train_baseline.py        trains, evaluates, writes baseline_report.md
       baseline_report.md       latest results
+    labeling/
+      GUIDE.md                 the six locked labels, rules, worked example
+      labeler.py               text-based labeling tool used by the notebook
     notebooks/
       colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
-    config.yaml              dataset names and data paths
+      label_real_calls.ipynb   hand-label real calls, saves to Google Drive
+    config.yaml              dataset names, data paths, label version
+
+## Plan
+
+1. Lock the labels (`labeling/GUIDE.md`) and calibrate on 20 calls together.
+2. Hand-label the 518 real calls in Colab (`notebooks/label_real_calls.ipynb`). This is the test set.
+3. Generate a larger AI-written training set of practice calls.
+4. Train the TF-IDF + logistic regression model on the synthetic calls.
+5. Test it on the hand-labelled real calls and report per-label scores.
+6. Improve the model (tune thresholds, better features) and compare against the baseline.
 
 See [baseline/README.md](baseline/README.md) for details and open questions.
 

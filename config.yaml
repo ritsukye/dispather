@@ -4,6 +4,8 @@ datasets:
   # Real 911 calls (518). Hand-labelled; used as the TEST set only.
   real_calls:
     hf_name: spikecodes/911-call-transcripts
+    # Pinned so call_id (row number) always points at the same call.
+    revision: acd57afccb0688c3b3f4417eaec6b704a87aff89
   # AI-generated practice calls used for TRAINING. Small files may be committed.
   synthetic:
     path: baseline/synthetic_transcripts.csv
@@ -13,7 +15,10 @@ paths:
   drive_data_dir: /content/drive/MyDrive/dispather/data
   # Local fallback (git-ignored) when not running in Colab.
   local_data_dir: data
-  # Hand-label file, relative to the data dir.
-  labels_file: real_call_labels.csv
+  # Hand-label files, one per person, relative to the data dir.
+  labels_file: labels_{labeler}.csv
+
+# The label set is LOCKED at this version. See labeling/GUIDE.md before changing it.
+guide_version: v1
 
 labels: [police, social_services, fire, medical, traffic, general_update]
