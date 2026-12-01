@@ -16,18 +16,27 @@ Text only. Everything is meant to run in Google Colab.
     labeling/
       GUIDE.md                 the six locked labels, rules, worked example
       labeler.py               text-based labeling tool used by the notebook
+    eval/
+      build_eval_set.py        merges the hand-label files into labels_eval_v1.csv (the test set) and checks it
+      evaluate_on_real.py      trains on a training CSV, scores it on the 518 real calls
+    synthetic/
+      generate_ai_calls.py     writes AI practice calls for training with Claude (needs an API key)
     notebooks/
       colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
       label_real_calls.ipynb   hand-label real calls, saves to Google Drive
+      eval_and_ai_training_data.ipynb  build the test set, score the baseline on real calls,
+                               write AI training calls, retrain and compare
     config.yaml              dataset names, data paths, label version
 
 ## Plan
 
-1. Lock the labels (`labeling/GUIDE.md`) and calibrate on 20 calls together.
-2. Hand-label the 518 real calls in Colab (`notebooks/label_real_calls.ipynb`). This is the test set.
-3. Generate a larger AI-written training set of practice calls.
+1. Lock the labels (`labeling/GUIDE.md`) and calibrate on 20 calls together. Done.
+2. Hand-label the 518 real calls in Colab (`notebooks/label_real_calls.ipynb`). This is the test set. Done:
+   `eval/build_eval_set.py` merges them into `labels_eval_v1.csv`.
+3. Generate a larger AI-written training set of practice calls (`synthetic/generate_ai_calls.py`).
 4. Train the TF-IDF + logistic regression model on the synthetic calls.
-5. Test it on the hand-labelled real calls and report per-label scores.
+5. Test it on the hand-labelled real calls and report per-label scores (`eval/evaluate_on_real.py`).
+   Steps 3-5 run in `notebooks/eval_and_ai_training_data.ipynb`.
 6. Improve the model (tune thresholds, better features) and compare against the baseline.
 
 See [baseline/README.md](baseline/README.md) for details and open questions.
@@ -38,7 +47,9 @@ See [baseline/README.md](baseline/README.md) for details and open questions.
 |---|---|---|
 | Real calls: [`spikecodes/911-call-transcripts`](https://huggingface.co/datasets/spikecodes/911-call-transcripts) (518) | Test set, hand-labelled | Loaded from Hugging Face with `datasets.load_dataset`, never committed |
 | Hand labels for the real calls | Test labels | Google Drive: `MyDrive/Fall 2026 Quarter/CSEN240 – Machine Learning/dispather/data/` |
-| Synthetic (AI-generated) calls | Training set | Small files in `baseline/` may be committed |
+| Merged test labels `labels_eval_v1.csv` | Test labels, one row per call | Google Drive data folder |
+| Template calls `baseline/synthetic_transcripts.csv` | v0 training set | Committed |
+| AI-written calls `ai_calls_v1.csv` | Training set | Google Drive data folder |
 
 Real calls and labels are sensitive: keep them out of git. `data/` is git-ignored,
 and `config.yaml` holds the dataset names and paths. In Colab the notebook mounts
