@@ -21,6 +21,7 @@ Text only. Everything is meant to run in Google Colab.
       evaluate_on_real.py      trains on a training CSV, scores it on the 518 real calls
     synthetic/
       generate_ai_calls.py     writes AI practice calls for training with Claude (needs an API key)
+      ai_calls_v1.csv          1,956 practice calls already written by Claude (no API key needed)
     notebooks/
       colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
       label_real_calls.ipynb   hand-label real calls, saves to Google Drive
@@ -33,7 +34,7 @@ Text only. Everything is meant to run in Google Colab.
 1. Lock the labels (`labeling/GUIDE.md`) and calibrate on 20 calls together. Done.
 2. Hand-label the 518 real calls in Colab (`notebooks/label_real_calls.ipynb`). This is the test set. Done:
    `eval/build_eval_set.py` merges them into `labels_eval_v1.csv`.
-3. Generate a larger AI-written training set of practice calls (`synthetic/generate_ai_calls.py`).
+3. Train on AI-written practice calls: `synthetic/ai_calls_v1.csv` (1,956 calls, ready to use), or generate a fresh set with `synthetic/generate_ai_calls.py` (needs an API key).
 4. Train the TF-IDF + logistic regression model on the synthetic calls.
 5. Test it on the hand-labelled real calls and report per-label scores (`eval/evaluate_on_real.py`).
    Steps 3-5 run in `notebooks/eval_and_ai_training_data.ipynb`.
@@ -49,7 +50,7 @@ See [baseline/README.md](baseline/README.md) for details and open questions.
 | Hand labels for the real calls | Test labels | Google Drive: `MyDrive/Fall 2026 Quarter/CSEN240 – Machine Learning/dispather/data/` |
 | Merged test labels `labels_eval_v1.csv` | Test labels, one row per call | Google Drive data folder |
 | Template calls `baseline/synthetic_transcripts.csv` | v0 training set | Committed |
-| AI-written calls `ai_calls_v1.csv` | Training set | Google Drive data folder |
+| AI-written calls `ai_calls_v1.csv` | Training set | `synthetic/` in the repo, copied to the Drive data folder by the notebook |
 
 Real calls and labels are sensitive: keep them out of git. `data/` is git-ignored,
 and `config.yaml` holds the dataset names and paths. In Colab the notebook mounts
