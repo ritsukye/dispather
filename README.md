@@ -16,6 +16,8 @@ Text only. Everything is meant to run in Google Colab.
     labeling/
       GUIDE.md                 the six locked labels, rules, worked example
       labeler.py               text-based labeling tool used by the notebook
+      AI_ASSISTED_ANNOTATION.md  how calls 50-283 were AI-assisted, reviewed, and kept leak-free
+      finalize_review.py       turns a reviewed proposal sheet into a new labels file (never overwrites)
     notebooks/
       colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
       label_real_calls.ipynb   hand-label real calls, saves to Google Drive
