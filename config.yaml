@@ -42,3 +42,9 @@ ai_calls:
   file: ai_calls_v1.csv
   model: claude-opus-5-5
   n_calls: 2000
+
+# Plan step 6 (model/compare_models.py): how the real calls are split.
+# dev = everything else (AI-assisted labels, 50-517): picks thresholds and the setup.
+# test = these sources only (human consensus, 0-49): never used for any choice.
+improve:
+  test_sources: [consensus]

@@ -22,11 +22,17 @@ Text only. Everything is meant to run in Google Colab.
     synthetic/
       generate_ai_calls.py     writes AI practice calls for training with Claude (needs an API key)
       ai_calls_v1.csv          1,956 practice calls already written by Claude (no API key needed)
+    model/
+      dispather_model.py       v1 model: per-label thresholds, caller-only text, char n-grams, chunked scoring
+      compare_models.py        tries 8 setups, picks thresholds + setup on dev calls (50-517),
+                               scores on the human-consensus test calls (0-49), saves the chosen model
+      predict.py               labels new transcripts with a saved model
     notebooks/
       colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
       label_real_calls.ipynb   hand-label real calls, saves to Google Drive
       eval_and_ai_training_data.ipynb  build the test set, score the baseline on real calls,
                                write AI training calls, retrain and compare
+      improve_model.ipynb      plan step 6: compare model fixes, save dispather_model_v1.joblib
     config.yaml              dataset names, data paths, label version
 
 ## Plan
@@ -38,7 +44,9 @@ Text only. Everything is meant to run in Google Colab.
 4. Train the TF-IDF + logistic regression model on the synthetic calls.
 5. Test it on the hand-labelled real calls and report per-label scores (`eval/evaluate_on_real.py`).
    Steps 3-5 run in `notebooks/eval_and_ai_training_data.ipynb`.
-6. Improve the model (tune thresholds, better features) and compare against the baseline.
+6. Improve the model (tune thresholds, better features) and compare against the baseline:
+   `notebooks/improve_model.ipynb` runs `model/compare_models.py`. Thresholds and the setup are chosen on
+   calls 50-517 (dev); the 50 human-consensus calls (0-49) are the untouched test set.
 
 See [baseline/README.md](baseline/README.md) for details and open questions.
 
