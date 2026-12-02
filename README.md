@@ -22,11 +22,16 @@ Text only. Everything is meant to run in Google Colab.
     synthetic/
       generate_ai_calls.py     writes AI practice calls for training with Claude (needs an API key)
       ai_calls_v1.csv          1,956 practice calls already written by Claude (no API key needed)
+      v2_cores/                155 hand-written scenario cores focused on police vs social services
+      make_ai_calls_v2.py      wraps each core in realistic call filler -> ai_calls_v2.csv
+      ai_calls_v2.csv          465 longer, messier practice calls (about 350 words, like real calls)
+      review_sheet.py          makes a review spreadsheet for a human checker and applies the answers
     model/
       dispather_model.py       v1 model: per-label thresholds, caller-only text, char n-grams, chunked scoring
       compare_models.py        tries 8 setups, picks thresholds + setup on dev calls (50-517),
                                scores on the human-consensus test calls (0-49), saves the chosen model
       predict.py               labels new transcripts with a saved model
+      compare_training_sets.py same setup, different training sets (e.g. v1 vs v1+v2)
     notebooks/
       colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
       label_real_calls.ipynb   hand-label real calls, saves to Google Drive
@@ -47,6 +52,11 @@ Text only. Everything is meant to run in Google Colab.
 6. Improve the model (tune thresholds, better features) and compare against the baseline:
    `notebooks/improve_model.ipynb` runs `model/compare_models.py`. Thresholds and the setup are chosen on
    calls 50-517 (dev); the 50 human-consensus calls (0-49) are the untouched test set.
+7. Better practice calls for police vs social services: `synthetic/ai_calls_v2.csv`. Check whether they
+   help with `python model/compare_training_sets.py DATA_DIR v1=synthetic/ai_calls_v1.csv
+   v1+v2=synthetic/ai_calls_v1.csv+synthetic/ai_calls_v2.csv`. Human check of the AI labels:
+   `python synthetic/review_sheet.py make synthetic/ai_calls_v2.csv review.xlsx`, then
+   `python synthetic/review_sheet.py apply synthetic/ai_calls_v2.csv review.xlsx ai_calls_v2_reviewed.csv`.
 
 See [baseline/README.md](baseline/README.md) for details and open questions.
 
@@ -59,6 +69,7 @@ See [baseline/README.md](baseline/README.md) for details and open questions.
 | Merged test labels `labels_eval_v1.csv` | Test labels, one row per call | Google Drive data folder |
 | Template calls `baseline/synthetic_transcripts.csv` | v0 training set | Committed |
 | AI-written calls `ai_calls_v1.csv` | Training set | `synthetic/` in the repo, copied to the Drive data folder by the notebook |
+| AI-written calls `ai_calls_v2.csv` | Training set, added to v1 | `synthetic/` in the repo |
 
 Real calls and labels are sensitive: keep them out of git. `data/` is git-ignored,
 and `config.yaml` holds the dataset names and paths. In Colab the notebook mounts

@@ -42,6 +42,9 @@ ai_calls:
   file: ai_calls_v1.csv
   model: claude-opus-5-5
   n_calls: 2000
+  # v2 (synthetic/make_ai_calls_v2.py): longer, messier calls for police vs social services.
+  # Train on v1 + v2 together; see model/compare_training_sets.py.
+  v2_file: ai_calls_v2.csv
 
 # Plan step 6 (model/compare_models.py): how the real calls are split.
 # dev = everything else (AI-assisted labels, 50-517): picks thresholds and the setup.

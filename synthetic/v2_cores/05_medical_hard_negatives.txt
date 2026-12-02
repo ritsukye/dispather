@@ -1,0 +1,233 @@
+# Hard negatives for social services: emotional family medical calls (a child
+# calling about a parent, an elderly person who fell, a scared spouse). Nobody
+# is neglected, in crisis or unsafe at home, so social services stays off.
+
+=== m01 | m | child calls about mom with bad stomach pain
+C: My mom is crying, her stomach hurts really, really bad.
+D: How old are you, sweetie?
+C: Nine. My dad's at work.
+D: You're doing a great job. How old is your mom?
+C: Thirty-five I think.
+D: Is she awake and talking to you?
+C: Yes. She's on the couch holding her tummy. She threw up two times.
+D: Is she pregnant?
+C: Mommy, are you pregnant? She says no.
+D: Okay. Is she bleeding anywhere?
+C: No.
+C: She says it's on the right side and it's the worst pain ever.
+D: Can you unlock the front door for me?
+C: Okay. I did it.
+
+=== m02 | m | elderly woman fainted at senior center, staff calling
+C: We have a lady here who fainted, she just slumped over in her chair.
+D: Is she awake now?
+C: She's coming around, she's kind of mumbling.
+D: Is she breathing normally?
+C: Yes. She's pale and sweaty.
+D: How old is she?
+C: Eighty-two. She's one of our regulars, she comes every Tuesday.
+D: Does she have any heart problems you know of?
+C: Her card says she has a pacemaker.
+C: Her daughter is on the way, I called her already.
+D: Keep her sitting down, don't let her stand up.
+
+=== m03 | m | husband chest pain, wife scared and crying
+C: My husband's having chest pains, please, he can't breathe right.
+D: How old is he?
+C: Fifty-eight. He's sweating and he's gray.
+D: Is he awake?
+C: Yes, he's sitting on the edge of the bed. He says it feels like an elephant.
+D: Does he have any aspirin he's not allergic to?
+C: Yes, we have some.
+D: Have him chew one regular aspirin.
+C: Okay. Okay, he's chewing it. Oh God, please hurry. We've been married thirty years.
+D: You're doing great. Stay with him.
+C: His arm is hurting too now. His left arm.
+
+=== m04 | m | baby not breathing right, parent frantic
+C: My baby, something's wrong, she's making a weird noise when she breathes.
+D: How old is the baby?
+C: Four months.
+D: Is she breathing right now?
+C: Yes, but it's fast and it's like a whistle, and her chest is sucking in.
+D: What color are her lips?
+C: Kind of dusky. She has a fever, she's had a cold.
+D: Keep her upright on your chest.
+C: Okay. I'm holding her. My husband is getting the car seat.
+D: Don't drive, stay where you are. Help is coming to you.
+C: Okay. I'm so scared.
+
+=== m05 | m | grandma fell, granddaughter visiting, no neglect
+C: My grandma fell down the stairs, I'm visiting her.
+D: Is she awake?
+C: Yeah, she's awake. She's at the bottom of the stairs. She says her wrist and her hip.
+D: Don't move her. Is she bleeding?
+C: Her elbow's scraped. Not bad.
+D: Did she hit her head?
+C: She says no. She says she just missed a step carrying laundry.
+D: How old is she?
+C: Seventy-nine. She's tough, she still gardens every day.
+C: She's telling me to stop fussing.
+
+=== m06 | m | diabetic teen low sugar, mom calling
+C: My son is diabetic and he's confused and sweaty, I think his sugar's low.
+D: Is he awake?
+C: Yes, he's talking but he's not making sense.
+D: Can he swallow?
+C: I think so.
+D: Do you have juice or glucose tabs?
+C: I have juice. Okay he's drinking it.
+D: How old is he?
+C: Fourteen.
+C: His monitor says forty-two. He went to basketball and didn't eat.
+D: Keep him sitting. Did he take insulin today?
+C: This morning, his normal amount.
+
+=== m07 | m | epileptic seizure at work, coworker calling
+C: My coworker is having a seizure, he's shaking on the floor.
+D: Move anything away from him that he could hit. Don't put anything in his mouth.
+C: Okay. We moved the chairs.
+D: How long has it been going?
+C: Like two minutes. It's slowing down.
+D: Does he have a history of seizures?
+C: Yes, he told us he has epilepsy. He said if it's more than five minutes call.
+C: Okay, it stopped. He's breathing kind of loud. He's not awake yet.
+D: Roll him on his side.
+
+=== m08 | m | pregnant woman in labor, husband panicking
+C: My wife is having the baby, the baby's coming right now!
+D: Okay. How far apart are the contractions?
+C: They're like, like no break between them, she says she has to push.
+D: Is this her first baby?
+C: Third. The last one came really fast too.
+D: Can you see the baby's head?
+C: Oh my God. Yes. I can see the head.
+D: Okay. I'm going to talk you through this. Get some clean towels.
+C: Okay! I've got towels!
+
+=== m09 | m | daughter calls, father had stroke symptoms
+C: Something's wrong with my dad, his face is drooping and he can't talk right.
+D: When did this start?
+C: Like ten minutes ago. He was eating lunch and dropped his fork.
+D: Can he raise both arms?
+C: His right arm won't go up.
+D: How old is he?
+C: Sixty-six.
+C: He's looking at me like he's scared. Dad, it's okay. It's okay.
+D: Don't give him anything to eat or drink.
+
+=== m10 | m | kid fell from monkey bars, parent crying
+C: My son fell off the monkey bars and his arm is bent the wrong way.
+D: Is he awake?
+C: Yes, he's screaming. He didn't hit his head, he landed on his arm.
+D: How old is he?
+C: Six.
+D: Is there any bone coming through the skin?
+C: No. It's just bent. It's swelling.
+D: Keep the arm still. Don't try to straighten it.
+C: Okay, baby, I'm here. It's okay. Mommy's here.
+
+=== m11 | m | teen allergic reaction at restaurant
+C: My daughter's having an allergic reaction, she ate something with peanuts.
+D: Is she having trouble breathing?
+C: Her throat feels tight, her lips are swelling.
+D: Does she have an EpiPen?
+C: Yes. I'm giving it now. Okay, I gave it.
+D: Note the time. Is she breathing?
+C: Yes, she's breathing, she's scared, she's crying.
+C: The waiter said there were no nuts in it. I asked twice.
+
+=== m12 | m | elderly husband found wife unresponsive, peaceful death likely
+C: My wife won't wake up. I think she's gone.
+D: Is she breathing?
+C: No. She's cold. She was sick a long time.
+D: I'm so sorry. Is she in bed?
+C: Yes. She was on hospice. The nurse said to call when it happened, but I couldn't find the number.
+D: Is anyone with you?
+C: My son's on his way.
+C: Fifty-four years. I just sat with her a while first.
+
+=== m13 | m | man cut hand badly on saw, wife calling
+C: My husband cut his hand on the table saw, it's really bad.
+D: Is he awake?
+C: Yes, he's talking. He's holding a towel on it, it's soaked.
+D: Are any fingers cut off?
+C: No, they're all there, it's a deep cut across his palm.
+D: Keep pressing hard. Raise his hand above his heart.
+C: Okay, he's doing it. He's getting really pale.
+D: Have him sit down on the floor.
+
+=== m14 | m | toddler swallowed button battery
+C: My toddler might have swallowed a battery, a little round one.
+D: How old?
+C: Two. It was from the remote, the cover was off, and one's missing.
+D: Is he breathing okay?
+C: Yes, he's acting normal, he's playing.
+D: Has he thrown up or had any drooling or trouble swallowing?
+C: No. Nothing.
+C: I only looked away for a second. I'm so stupid.
+D: You're not stupid. You're doing the right thing.
+
+=== m15 | m | older man dizzy, low blood pressure, wife worried
+C: My husband is really dizzy and he almost passed out in the kitchen.
+D: Is he awake now?
+C: Yes, I got him in a chair. He says the room is spinning.
+D: How old is he?
+C: Seventy-three. He started a new blood pressure pill yesterday.
+D: Any chest pain?
+C: No. He says no.
+C: He's never like this. He's so stubborn, he didn't want me to call.
+
+=== pm07 | p,m | home invasion, wife injured, husband calling, no crisis
+C: Someone broke into our house and hit my wife!
+D: Is the person still there?
+C: He ran out the back. He took her purse.
+D: Where is she hurt?
+C: Her head, she's bleeding from her head. She's awake.
+D: Press a clean towel on it.
+C: Okay. Honey, hold this. It's okay.
+D: What did he look like?
+C: Hoodie, mask. He was skinny. He went over the back fence.
+C: Our kids are upstairs, they're okay, they slept through it.
+
+=== pm08 | p,m | child calls, dad hurt in fight with neighbor
+C: My dad got in a fight with the neighbor and he's bleeding.
+D: How old are you?
+C: Eleven.
+D: Where is your dad bleeding?
+C: His nose and his eye. The neighbor punched him a lot.
+D: Is the neighbor still there?
+C: He went back in his house. He was yelling.
+D: Is your dad awake and talking?
+C: Yes, he's sitting on the steps. He told me to call.
+C: My mom's at work. I'm with my little sister.
+
+=== pm09 | p,m | hit by stray bullet, family at home
+C: Somebody shot through our window and my son is hit!
+D: Where is he hit?
+C: In his leg. Oh my God, there's so much blood.
+D: Press on it hard with a towel.
+C: I'm pressing! He's crying. He's twelve.
+D: Did you see who did it?
+C: No, we heard a bunch of shots outside and then the window broke.
+C: We were just watching TV. We were just watching TV.
+
+=== pm10 | p,m | elderly woman mugged, broken hip, granddaughter calling
+C: My grandmother got mugged in the parking lot and she can't get up.
+D: Is she awake?
+C: Yes. She says her hip. She's crying.
+D: Don't move her. Did they take anything?
+C: Her purse. A guy grabbed it and she fell.
+D: Which way did he go?
+C: In a white car, out toward the highway.
+C: She's eighty-five. She's shaking.
+
+=== pm11 | p,m | stabbing in apartment, roommate calling, adults
+C: My roommate just got stabbed by some guy who came to the door.
+D: Where is he stabbed?
+C: His stomach. He's holding it. He's on the kitchen floor.
+D: Is he awake?
+C: Yeah, he's talking, he says it hurts so bad.
+D: Press on the wound with a towel. Is the guy still there?
+C: No, he ran down the stairs. I think it was about money.
+C: There's so much blood. Please hurry.
