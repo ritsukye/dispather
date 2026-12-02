@@ -1,0 +1,254 @@
+# Overlaps with medical, plus calls that need neither police nor social services.
+
+=== sm01 | s,m | overdose roommate, no crime
+C: My roommate isn't waking up, I think she took too many of her pills.
+D: Is she breathing?
+C: Barely. Like every few seconds. Her lips look blue.
+D: Do you know what she took?
+C: Her anxiety pills, the bottle's empty. It was full yesterday.
+D: Has she said anything about hurting herself?
+C: She's been really down. She broke up with her girlfriend last week.
+D: Get her on her back. Tilt her head back. Is there any narcan in the house?
+C: No. Oh my God. Okay she's on her back.
+C: {f}, {f}, wake up. She made a noise.
+
+=== sm02 | s,m | cut wrists, conscious
+C: My brother cut his wrists, there's blood everywhere.
+D: Is he conscious?
+C: Yes, he's sitting on the bathroom floor. He's saying leave him alone.
+D: I need you to get a towel and press on the cuts really hard.
+C: He won't let me. Okay, he's letting me. It's still coming through.
+D: Keep pressing. Don't lift it to look.
+C: He's been depressed for months. He said he was fine yesterday.
+D: Is there anything else in the room? Pills, a blade?
+C: A razor blade on the sink. I threw it in the hall.
+
+=== sm03 | s,m | elderly woman fell, alone for days, neglect
+C: I came to check on my aunt and she's on the floor, I think she's been there since yesterday.
+D: Is she awake?
+C: She's awake. She says she fell going to the bathroom and couldn't get up. She's so weak.
+D: Is she bleeding anywhere?
+C: Her hip, she says her hip. She can't move her leg. She soiled herself.
+D: Don't try to move her.
+C: She lives alone, she refuses to go to a home. She hasn't been eating, the fridge is empty.
+C: She's ninety-one. I should have been checking more.
+
+=== sm04 | s,m | teen alcohol poisoning at party, friends scared
+C: My friend drank like half a bottle of vodka and she's throwing up and she won't wake up all the way.
+D: Is she breathing?
+C: Yes. She's snoring and she's throwing up.
+D: Turn her on her side so she doesn't choke.
+C: Okay we got her on her side.
+D: How old is she?
+C: Sixteen. We're at a party. Her parents don't know she's here.
+C: Are we going to get in trouble? Please don't tell anyone, just help her.
+
+=== sm05 | s,m | heroin overdose in public restroom
+C: There's a man passed out in the bathroom at the library and there's a needle next to him.
+D: Is he breathing?
+C: Snoring sounds. Really slow. He's gray.
+D: Do you have narcan there?
+C: We have a kit, our security guy is getting it.
+D: Okay, when he gets it, spray it up one nostril.
+C: He's doing it. He sprayed it.
+C: He's moving. He's waking up. He's throwing up.
+D: Turn him on his side.
+C: We see him in here a lot. He sleeps in the reading room. He's a nice guy.
+
+=== sm06 | s,m | took pills after argument, says she wants to die, kids? none
+C: I took a bunch of pills. I don't want to be here anymore.
+D: Okay. I want to help you. What did you take?
+C: Tylenol. The whole bottle. And some of my sleeping pills.
+D: How long ago?
+C: Half an hour.
+D: Are you alone?
+C: Yeah. I'm in my car outside my apartment.
+D: Unlock your door for me. Are you feeling sick?
+C: My stomach hurts. I'm dizzy.
+C: I'm sorry. I don't know why I called. I guess I don't really want to.
+
+=== sm07 | s,m | homeless man frostbite, can't walk
+C: There's a man under the overpass and his feet are all black, I think it's frostbite.
+D: Is he awake?
+C: Yes, he's talking. He says he can't feel them.
+D: Is he able to walk?
+C: No, he tried to stand and fell over.
+D: Is he sick otherwise?
+C: He's shivering. He says he's been out here a week. All his stuff got stolen.
+C: He's so thin. Somebody has to take care of this man.
+
+=== sm08 | s,m | man had seizure from alcohol withdrawal, lives alone in poor conditions
+C: My neighbor just had a seizure on his porch.
+D: Is he still seizing?
+C: No, it stopped. He's kind of confused now.
+D: Is he breathing normally?
+C: Yeah. He's breathing. He hit his head on the step, it's bleeding a little.
+C: He's been trying to stop drinking on his own. He has nobody. His place is a mess.
+D: Don't let him get up yet.
+
+=== pm01 | p,m | stabbing at bar, no crisis
+C: A guy just got stabbed outside the bar.
+D: Where is he hurt?
+C: His side. He's holding it. There's a lot of blood.
+D: Is he awake?
+C: Yeah, he's yelling. He's sitting on the curb.
+D: Get something and press hard on the wound.
+C: I'm using my shirt.
+D: Is the person who did it still there?
+C: He ran. Tall guy, black hoodie, toward the train station.
+
+=== pm02 | p,m | DV injury, adult only, no support asked
+C: My girlfriend's ex just broke in and hit her with a lamp.
+D: Is she conscious?
+C: Yeah, she's awake. She's bleeding from her head, a lot.
+D: Is he still there?
+C: No, he ran out when I came out of the bedroom. He drove off.
+D: Press a clean cloth on the cut.
+C: Okay. She's dizzy. She says she wants to throw up.
+D: Do you know his name?
+C: Yeah, {m}. She has a restraining order on him.
+
+=== pm03 | p,m | assault, elderly victim injured, robbery
+C: Somebody just knocked my grandpa down and took his wallet.
+D: Is he hurt?
+C: He hit his head on the sidewalk. There's a cut and his wrist looks wrong, bent.
+D: Is he awake and talking?
+C: Yes, he's talking. He's confused about what happened.
+D: Don't move him. Which way did the person go?
+C: Toward the park. A kid on a bike, red helmet.
+C: He's eighty-seven. He just went to get the paper.
+
+=== pm04 | p,m | shooting, victim alive
+C: Somebody's been shot! In front of the store!
+D: Where is he hit?
+C: His leg. And his arm, I think. He's on the ground.
+D: Is he breathing?
+C: Yes, he's screaming.
+D: Is the shooter still there?
+C: No, a car drove by and shot and kept going. Black car.
+D: Press on the leg wound as hard as you can with anything you have.
+C: Somebody's doing it. Hurry. Please.
+
+=== pm05 | p,m | gang beating, teen injured, no crisis
+C: A group of kids just jumped another kid and he's not getting up.
+D: Is he breathing?
+C: Yeah, he's moaning. His face is all bloody.
+D: Where are the kids who did it?
+C: They ran into the apartments. Like five of them.
+D: How old is the boy?
+C: Fifteen maybe. He's got a school uniform on.
+C: He says his ribs. He can't breathe right.
+
+=== pm06 | p,m | wife beaten, husband still there, no kids, no support asked
+C: My husband hit me and I think my nose is broken.
+D: Where is he now?
+C: In the garage. He's drinking.
+D: Are you bleeding?
+C: Yes, a lot. It won't stop.
+D: Pinch your nose and lean forward.
+D: Are there any weapons in the house?
+C: His guns are locked in the safe. He has the key.
+C: I just want him arrested. I'm done.
+
+=== psm01 | p,s,m | overdose plus dealer threats, kids in home
+C: My husband overdosed and the guy who sold it to him is still here and won't leave.
+D: Is your husband breathing?
+C: Barely. He's gray. I gave him narcan, he's moving a little.
+D: Good. Keep him on his side. Where's the other man?
+C: In the living room. He's saying nobody better call the cops. He has a gun in his belt.
+D: Are there children there?
+C: My two little girls, they're upstairs asleep.
+C: He's been clean a year. I don't know how this happened.
+
+=== psm02 | p,s,m | DV with kids, victim injured, wants to leave
+C: He beat me and the kids saw everything.
+D: Are you hurt?
+C: My eye is swollen shut and my lip is split. I think my ribs.
+D: Where is he?
+C: He left in the truck. He said he's coming back.
+D: Where are the kids?
+C: Here, they're crying. Four and seven.
+C: I need to get out of here before he comes back. I don't have family here.
+
+=== psm03 | p,s,m | psychotic son stabbed father
+C: My son stabbed my husband! He's not in his right mind!
+D: Where is your husband hurt?
+C: His arm, his hand. He grabbed the knife. It's bleeding so much.
+D: Where is your son?
+C: He ran out the back. He has schizophrenia, he stopped his meds. He thinks we're imposters.
+D: Get a towel and press on the wound.
+C: I'm pressing. My husband is talking, he's okay, he's pale.
+C: Please don't hurt my son. He's sick.
+
+=== psm04 | p,s,m | elderly woman beaten and neglected by caregiver
+C: I'm a neighbor, the old lady next door just came to my door bleeding and says her caregiver hit her.
+D: Where is she bleeding?
+C: Her forehead and her arm. She has bruises all over, old and new.
+D: Is she awake and talking?
+C: Yes. She's shaking. She's so thin, she says the woman doesn't feed her.
+D: Is the caregiver still there?
+C: Yes, I can see her car in the driveway.
+C: She's ninety. She's terrified to go back.
+
+=== psm05 | p,s,m | suicide attempt by gunshot, wounded, gun still in home, family
+C: My dad shot himself. He's alive. He's breathing.
+D: Where is he hit?
+C: His shoulder, I think he missed. There's a lot of blood.
+D: Where's the gun?
+C: On the floor. Should I touch it?
+D: Don't touch it if you don't have to. Is anyone else in the house?
+C: My mom and my little brother.
+D: Press on the wound with a towel.
+C: He left a note. He's been so depressed since he got laid off.
+
+=== n01 | (none) | pocket dial, kids in background
+C: Hello? Oh. Oh no, I'm sorry, I think my son was playing with my phone.
+D: Is everything okay there?
+C: Yes, everything's fine. He's four, he hit the emergency button.
+D: Okay. Nobody needs help?
+C: No, we're fine. I'm so sorry. We're just at the park.
+D: That's okay. Can you tell me where you are just in case?
+C: The park on Lincoln, by the swings. Really, we're fine. {m}, give me that. Sorry!
+
+=== n02 | (none) | asking for non-emergency info
+C: Hi, um, I wanted to know what time the DMV opens tomorrow.
+D: Ma'am, this is 911. Is there an emergency?
+C: Oh, no. I'm sorry. I couldn't find the number.
+D: That's okay. You'll want to call the county information line.
+C: Okay, do you have that number?
+D: You can look it up online or dial 311.
+C: Thank you so much, sorry.
+
+=== n03 | (none) | caller thinks noise was gunshots, it was fireworks, resolved
+C: I just heard a couple bangs outside, I thought it was gunshots.
+D: Can you see anything?
+C: Hold on. Oh, it's the kids across the street. They're lighting fireworks. I can see the sparkles.
+D: Is anybody hurt?
+C: No, they're all laughing. Sorry, it's the holiday weekend.
+D: That's okay. Better to call.
+C: Yeah, never mind. Thanks.
+
+=== n04 | (none) | caller wants to report power outage
+C: Yeah, our whole street lost power.
+D: Is there any fire, sparking, or wires down?
+C: No, nothing like that. It just went out. The whole block is dark.
+D: Is anyone on oxygen or medical equipment that needs power?
+C: No, no one here.
+D: Okay. You'll want to call the power company to report it.
+C: I tried, they had a long hold time. Okay, I'll try again.
+
+=== n05 | (none) | elderly caller confused about time change, asks for time
+C: Hello, what time is it? My clocks are all different.
+D: Ma'am, is there an emergency?
+C: No, I'm sorry. The clocks changed and I don't know which one is right.
+D: Are you okay otherwise? Are you safe?
+C: Oh yes, I'm fine, my daughter's coming for lunch. I just didn't want to be late.
+D: It's ten fifteen.
+C: Thank you dear. Sorry to bother you.
+
+=== n06 | (none) | prank call, teens laughing
+C: Yeah, I'd like to report a, um, a refrigerator that's running.
+D: Is there an emergency?
+C: [laughing] It's running away! Go catch it!
+D: This line is for emergencies. Calling 911 as a prank is a crime.
+C: [laughing] Okay okay, sorry. [hangs up]

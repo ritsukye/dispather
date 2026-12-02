@@ -1,0 +1,465 @@
+# Police-only calls. Many are hard negatives: the caller is scared, crying,
+# elderly or upset, but nothing needs a social-services follow-up.
+# Format: "=== id | labels | note", then C:/D: lines. {m}/{f} = random names.
+
+=== p01 | p | scared elderly caller, burglar outside, no crisis
+C: Somebody's trying to get in my back door, I can hear them working the lock.
+D: Okay, are you inside the house right now?
+C: Yes, I'm in the bedroom, I'm by myself, my husband passed last year, I'm eighty-one.
+D: Okay, I want you to stay in that room. Can you lock the bedroom door?
+C: I locked it. Oh God, I heard the screen door. I heard it bang.
+D: Did you see anybody?
+C: I saw a man in a dark hoodie by the shed when I turned the porch light on, then he went around back.
+D: Was he carrying anything?
+C: I couldn't tell, it was dark. Maybe a bag. Something long, maybe a crowbar, I don't know.
+D: Okay. Stay away from the windows.
+C: I'm shaking so bad. I'm sorry.
+D: You're doing fine. Is there a car outside that you don't recognize?
+C: There's a white van that's been parked across the street since about nine.
+D: Can you see a plate?
+C: No, my eyes aren't good enough. It's white, older, no windows on the side.
+C: It's quiet now. Is he gone? I don't know if he's gone.
+D: Just stay where you are and keep talking to me.
+
+=== p02 | p | crying teen, phone stolen, not a crisis
+C: Someone just took my phone, I'm calling from my friend's phone.
+D: Okay, slow down. Where did this happen?
+C: Outside the bus stop, he just grabbed it out of my hand and ran.
+D: Did he hurt you or threaten you at all?
+C: No, he just shoved past me. I'm fine, I'm just, my mom's going to kill me, it's brand new.
+D: Okay. Which way did he run?
+C: Toward the gas station, then behind the laundromat.
+D: What did he look like?
+C: Tall, skinny, gray sweatpants, a black puffer jacket, he had like a red backpack.
+D: Any idea about age?
+C: Like eighteen, twenty maybe.
+D: How old are you?
+C: Fifteen.
+D: Is anyone with you right now?
+C: My friend {f}. We're still at the bus stop.
+C: Can you track it? It has find my phone on it.
+D: The officer can go over that with you. Stay where you are.
+
+=== p03 | p | road-rage threat, upset caller
+C: There's a guy following me, he's been on my bumper for like five miles.
+D: Are you driving right now?
+C: Yes, I'm on the highway. He flipped me off and then he pulled up next to me and showed me a gun.
+D: He showed you a gun?
+C: He held it up to the window. A black handgun.
+D: Okay, don't go home. Keep driving where there are other people. What are you driving?
+C: A blue Honda Civic. He's in a silver pickup, a Silverado I think, with a toolbox in the back.
+D: Can you see his plate?
+C: Starts with K-T-something. He's behind me again. I'm so scared, my hands are sweating.
+D: What exit are you near?
+C: I just passed the mall exit. He's still there.
+D: Okay, I want you to take the next exit and stay on the line with me.
+C: Okay. Okay. He's getting off too.
+
+=== p04 | p | shoplifting, store manager
+C: Yeah, this is the manager at the pharmacy, we've got a shoplifter who's refusing to leave.
+D: Is the person still in the store?
+C: He's at the front by the registers. He filled a bag with razors and baby formula and my guy stopped him at the door.
+D: Did anyone get hurt?
+C: No. He's yelling and cussing at my employee, he threw a basket.
+D: Does he have any weapons?
+C: Not that we've seen. He keeps his hand in his pocket though.
+D: Can you describe him?
+C: Late thirties, beard, Carhartt jacket, ball cap.
+C: Hold on. He's saying he's going to come back and wait for us in the parking lot.
+D: Okay, don't try to stop him if he leaves. Just watch which way he goes.
+C: Yeah we're not touching him. We have him on camera too.
+
+=== p05 | p | car break-in, angry caller
+C: Somebody smashed my car window in the parking garage and took my laptop bag.
+D: Are they still around?
+C: No, I just came back and it's glass everywhere.
+D: Did you see anyone?
+C: There's a guy on the third level who was looking in cars when I walked in, I didn't think anything of it.
+D: What did he look like?
+C: White guy, maybe forty, green army jacket, he had a bike with him.
+C: My work laptop was in there. This is the third time this month in this garage, it's ridiculous.
+D: Is there security on site?
+C: There's supposed to be. I haven't seen anybody.
+D: Don't touch the car any more than you have to.
+C: Okay. I already opened the door, sorry.
+
+=== p06 | p | domestic argument, adults only, caller wants him removed, no support asked
+C: My boyfriend is drunk and he won't leave my apartment.
+D: Has he hurt you?
+C: He pushed me against the wall, he didn't hit me. He punched the door, there's a hole in it.
+D: Are there any weapons in the home?
+C: No. Well, kitchen knives. He's not holding anything.
+D: Where is he now?
+C: In the living room. I'm in the bathroom with the door locked.
+D: Is anybody else in the apartment? Any children?
+C: No, just us. I just want him out. It's my lease.
+D: Has he been drinking a lot?
+C: All day. He's yelling that I'm calling the cops on him.
+C: He's banging on the door now. {m}, stop!
+D: Stay in the bathroom, keep the door locked.
+C: I don't want anything else, I just want him gone tonight.
+
+=== p07 | p | fraud on elderly, emotional, but crime only
+C: I think I just got scammed, I gave a man four thousand dollars.
+D: Okay, is the man still there?
+C: He just left. He said he was from the bank and my account was compromised and he needed to take the cash for safekeeping.
+D: He came to your house?
+C: Yes, in a car. He showed me a badge. I'm such a fool.
+D: You're not a fool. Do you remember what the car looked like?
+C: Dark, a sedan. A Nissan maybe.
+D: Which direction did it go?
+C: Toward Main. He said he'd be back tomorrow with paperwork.
+D: Okay. Did he give you any paper or card?
+C: A business card, it says Federal Fraud Department, there's a phone number on it.
+C: That was my savings. My daughter is going to be so upset with me.
+D: Hold on to that card, don't throw anything away.
+
+=== p08 | p | bar fight, no injuries yet
+C: There's a fight in the parking lot outside the bar, like six guys.
+D: Are there any weapons?
+C: One guy's swinging a bottle. Somebody yelled he's got a knife but I didn't see one.
+D: Is anyone hurt?
+C: Not that I can see, they're just shoving and swinging. Oh, one guy got knocked down but he got back up.
+D: Where are you?
+C: I'm the bouncer, I'm at the door, I'm not going out there.
+D: Good. Can you describe the guy with the bottle?
+C: Bald, red flannel. He came in with the group from the wedding.
+C: They're moving toward the street now. There's people filming.
+
+=== p09 | p | trespasser in yard, nervous mom
+C: There's a man in my backyard and my kids are home.
+D: Is he trying to get inside?
+C: He's going through our garage. The side door's open.
+D: Where are you and the kids?
+C: Upstairs. I took them in my room. They're asleep, they don't know.
+D: Okay. Can you see him from where you are?
+C: Yeah, from the window. He came out with my son's bike. He's walking it out the gate.
+D: What's he wearing?
+C: Black jeans, white hat, gray sweatshirt.
+D: Did he see you?
+C: I don't think so.
+C: My husband works nights. I don't, I don't know what to do.
+D: You're doing exactly the right thing. Stay upstairs.
+
+=== p10 | p | hit by neighbor's threats, ongoing feud
+C: My neighbor just threatened to shoot my dog.
+D: Did he show a gun?
+C: He went inside and came back with a rifle and stood on his porch with it.
+D: Is he pointing it at anyone?
+C: He's just holding it. He's saying if the dog barks one more time he's going to take care of it.
+D: Where are you right now?
+C: Inside, I brought the dog in.
+D: Has this happened before?
+C: We've had problems with him about the fence for a year. He's never had a gun out before.
+D: Is he still on his porch?
+C: Yeah. He's yelling stuff. Now he's sitting down with it on his lap.
+
+=== p11 | p | stolen car, caller panicked
+C: My car's gone, my car's gone, I parked it right here.
+D: Okay, where are you?
+C: In front of the gym. I was in there for an hour.
+D: Are you sure it wasn't towed?
+C: There's no signs, it's not a tow zone. My kid's car seat was in it.
+D: What's the car?
+C: Black Toyota RAV4, 2019. I have the plate on my insurance card, hold on.
+C: I need to get my daughter from daycare in twenty minutes, I don't have a car.
+D: Okay, do you have a key with you?
+C: Yes, I have the key. They took it without the key.
+
+=== p12 | p | kids vandalizing, older caller annoyed
+C: There's a bunch of teenagers spray painting the side of the church.
+D: Are they there right now?
+C: Yes, four or five of them, they're laughing, they've got a speaker going.
+D: Are they doing anything else?
+C: One of them just kicked over the sign. Now they're throwing rocks at the windows. One broke.
+D: Can you describe any of them?
+C: Hoodies, one has a bright yellow jacket. They came on bikes.
+C: They've done this before. Nobody ever does anything.
+
+=== p13 | p | suspicious person checking doors, careful caller
+C: I don't know if this is an emergency, but there's a guy going down the street pulling on car door handles.
+D: That's fine, you did the right thing calling. Where is he now?
+C: In front of the yellow house, number forty-two. He just opened one and got in.
+D: Is he still in the car?
+C: He's in there going through the glovebox, I can see the dome light.
+D: Can you describe him?
+C: Medium build, dark clothes, a headlamp on, like for camping.
+C: He's out now, he's going to the next one.
+
+=== p14 | p | DV past incident, reporting violation of protective order, no support asked
+C: My ex is outside my house and he has a restraining order.
+D: Is he trying to get in?
+C: He's sitting in his car in front. He drove by three times and now he parked.
+D: Has he threatened you tonight?
+C: He texted me that I'd regret it. I have the order in my hand, it's valid until next year.
+D: Is anyone with you?
+C: My roommate. We're inside, doors are locked.
+D: What's he driving?
+C: Red Jeep Cherokee, the back window has a sticker on it.
+C: He's getting out. He's walking up to the porch.
+D: Do not open the door.
+
+=== p15 | p | gunshots heard, no one hurt known
+C: I just heard like five or six gunshots outside.
+D: Do you know where they came from?
+C: Down the block near the basketball court. Then a car took off really fast.
+D: Did you see the car?
+C: Dark sedan, no lights on. It went toward the freeway.
+D: Do you see anyone hurt?
+C: I don't see anybody on the ground. People are running.
+C: My kids were out there an hour ago. They're inside now, thank God.
+D: Stay inside and away from the windows.
+
+=== p16 | p | package theft caught in act
+C: There's a woman stealing packages off porches on my street right now.
+D: Okay, where are you?
+C: I'm looking at her from my window. She's put like four boxes in her trunk.
+D: What's the vehicle?
+C: Gold minivan, there's a dent on the back door.
+D: Can you see the plate?
+C: Yeah, I'll read it, it's, hold on, I'm zooming in on my phone.
+C: She's going up to my neighbor's house now.
+
+=== p17 | p | missing adult, mom worried, no crisis indicators
+C: My son hasn't come home and he's not answering his phone.
+D: How old is your son?
+C: Twenty-two. He went to work this morning and his boss said he never showed up.
+D: When did you last talk to him?
+C: Last night around ten. He was fine, normal, we watched the game.
+D: Has he ever done this before?
+C: Never. He calls me if he's even ten minutes late. His car's not at his work.
+D: What's he driving?
+C: Gray Ford Focus. He's got a dent in the front bumper.
+D: Any problems with anyone lately? Anyone he owes money to?
+C: Not that I know of. He has a girlfriend, she hasn't heard from him either.
+
+=== p18 | p | burglary discovered, distraught but safe
+C: Somebody broke into my apartment, the door's kicked in.
+D: Are you inside?
+C: I'm in the hallway. I didn't go in.
+D: Good. Don't go in. Is there anyone who could still be inside?
+C: I don't know. I hear nothing. The TV's gone, I can see that from here.
+C: My grandmother's jewelry was in there. That's all I had of hers.
+D: I'm sorry. Is there a neighbor you can stay with?
+C: Yeah, the lady across the hall opened her door.
+
+=== p19 | p | man exposing himself at park
+C: There's a man at the park exposing himself to people.
+D: Is he still there?
+C: He's by the bathrooms near the playground. There are kids here.
+D: What does he look like?
+C: Older, white beard, tan coat, he's got a shopping bag.
+D: Did he touch anyone?
+C: No. He's just standing there. He did it to a mom with a stroller and she screamed.
+C: Now he's walking toward the parking lot.
+
+=== p20 | p | assault threat over parking, caller angry
+C: This guy just threatened to beat my head in over a parking spot.
+D: Did he hit you?
+C: No, he got in my face and spit on my windshield and said he'd wait for me.
+D: Where is he?
+C: He's standing next to my car. I'm still inside it.
+D: Any weapons?
+C: He has a tire iron in his hand now.
+D: Stay in your car and lock the doors.
+C: They're locked. He's walking around it.
+
+=== p21 | p | landlord illegally locked out tenant, dispute
+C: My landlord changed my locks and threw my stuff on the lawn.
+D: Is the landlord there now?
+C: Yes. He's standing in the doorway with two other guys and they won't let me in.
+D: Has anyone gotten physical?
+C: One of them shoved me off the porch. I'm okay.
+C: I'm paid through the end of the month, I have the receipt.
+D: Are they threatening you?
+C: He said if I come back he'll have me dragged out.
+
+=== p22 | p | burglars emptying vacation home, calm caller
+C: Some guys are breaking into the house next door, I think the owners are on vacation.
+D: How many people?
+C: Two. They came in a truck. They're carrying a TV out to it right now.
+D: Did you see their faces?
+C: One has a beard, the other one's wearing a mask. Not like a medical mask, like a ski mask.
+D: What color is the truck?
+C: White, a flatbed. It says something on the door, like a fake company.
+C: They're loading a couch now. They're not even in a hurry.
+
+=== p23 | p | drunk man starting fights at gas station, no injuries
+C: There's a drunk guy at the gas station starting fights with customers.
+D: Has he hit anyone?
+C: He swung at a guy at the pump and missed, then he kicked the trash can over.
+D: Where is he now?
+C: He's inside yelling at the cashier. He's knocking stuff off the shelves.
+D: Any weapons?
+C: He keeps saying he has a knife. I haven't seen one.
+D: Are you the clerk?
+C: No, I'm a customer, I'm outside by my car. The cashier locked herself behind the counter.
+
+=== p24 | p | woman followed home, frightened
+C: There's a man who's been following me since I got off the train.
+D: Where are you now?
+C: Walking down Elm, I'm almost home. I don't want to go home because then he'll know where I live.
+D: Smart. Is there a store or somewhere open near you?
+C: There's a pharmacy on the corner.
+D: Go inside there and stay on the phone with me.
+C: Okay, I'm going in. He stopped across the street. He's just watching.
+D: What does he look like?
+C: Tall, black coat, a beanie. He was on the same car as me.
+
+=== p25 | p | caller reports online threat to school
+C: I'm a parent, my daughter showed me a post where a kid says he's going to shoot up the school tomorrow.
+D: Do you know who posted it?
+C: She says it's a boy in her grade. The account name is his initials and a number.
+D: What exactly does it say?
+C: It says don't come to school tomorrow, there's a picture of a gun on a bed.
+D: Do you know where he lives?
+C: She thinks over by the reservoir. She's crying, she's scared to go tomorrow.
+D: Can you screenshot it before it gets deleted?
+C: I did, I have it.
+
+=== p26 | p | assault of a store employee, already over
+C: A guy just punched my coworker and ran out with the tip jar.
+D: Is your coworker hurt?
+C: She says she's fine. Her lip's a little red but no bleeding. She doesn't want an ambulance.
+D: Okay. Which way did he go?
+C: Out the side door toward the alley. He had a skateboard.
+D: Describe him for me.
+C: Short, blond, maybe twenty, Lakers jersey, white shorts.
+C: It was like forty dollars. It's not even about the money.
+
+=== p27 | p | elderly man, someone keeps stealing his mail, upset, fine otherwise
+C: Somebody's been opening my mailbox and stealing my checks.
+D: Is someone there right now?
+C: Yes, I'm watching him do it right now! There's a young fella in a hoodie with his hand in the box.
+D: Okay. Stay inside. What's he wearing?
+C: Blue hoodie, jeans, he's got a backpack. He's on a scooter.
+C: My pension check came today. I've been waiting at the window all morning for this.
+
+=== p28 | p | carjacking attempt
+C: Someone tried to pull me out of my car at the light!
+D: Are you hurt?
+C: No, I hit the gas and got away. He had something in his hand, like a gun or something black.
+D: Where are you now?
+C: I'm in the hospital parking lot, I just pulled in. My heart is going crazy.
+D: Where did this happen?
+C: Fifth and Grand, at the red light. There were two of them, the other one stayed by a car.
+D: What were they driving?
+C: Black Charger with tinted windows.
+
+=== p29 | p | ex taking kids against custody order, caller frantic but legal matter + police
+C: My ex just took my kids from school and it's not his day.
+D: Is there a custody order?
+C: Yes, I have full custody, he only gets weekends supervised.
+D: Do you know where he's taking them?
+C: He texted me he's taking them to his mother's in another state. He's not supposed to leave the county.
+D: How old are the children?
+C: Seven and four.
+D: What's he driving?
+C: A green Subaru Outback.
+D: Has he ever hurt the kids?
+C: No, never. He's just doing this to get back at me. He's not dangerous to them.
+
+=== p30 | p | caller witnessed someone breaking into ATM
+C: There's two guys trying to rip the ATM out of the wall at the bank on Oak.
+D: Are you there?
+C: I'm across the street at the bakery, I came in early to start the ovens.
+D: How are they doing it?
+C: They've got a chain on it hooked to a truck. The alarm's going off.
+D: What kind of truck?
+C: Black, older, big. It's backing up, the wall is cracking.
+
+=== p31 | p | upset mom, son's bike stolen by older kids, son not hurt
+C: Some older boys just took my son's bike from him.
+D: Is your son hurt?
+C: No, he's okay, he's crying but he's okay. They pushed him off it and rode away.
+D: How old is he?
+C: Nine.
+D: How many boys?
+C: Three. Maybe thirteen, fourteen. He says one of them is from the apartments behind the school.
+C: He saved up for that bike all summer.
+
+=== p32 | p | caller hears woman screaming outside, unknown cause
+C: I hear a woman screaming outside, like help me, help me.
+D: Can you see her?
+C: No, it's coming from the alley behind my building. Now there's a man's voice.
+D: What's he saying?
+C: I can't make it out. Something like shut up. Now it stopped.
+D: Did you hear anything else? Like a car door, anything?
+C: A car door slammed and a car drove off fast. I didn't see it.
+
+=== p33 | p | caller's ex harassing by phone, threats
+C: My ex keeps calling me and saying he's going to come burn my house down.
+D: When was the last call?
+C: Two minutes ago. He's called like thirty times tonight.
+D: Do you think he's on his way?
+C: He said he's in the car. He knows where I live.
+D: Does he have any weapons?
+C: He has guns at his house. He's a hunter.
+D: Is anyone with you?
+C: No. I'm alone. I'm about to leave and go to my sister's.
+
+=== p34 | p | caller sees person with gun in waistband at store
+C: There's a guy in the grocery store with a gun sticking out of his pants.
+D: Is he threatening anyone?
+C: No, he's just shopping. But he keeps looking around weird and he went back to the registers twice.
+D: Can you describe him?
+C: Black jacket, red shoes, gray jeans, he's got a basket with like nothing in it.
+C: I left my cart and walked out, I'm in my car.
+
+=== p35 | p | robbery of a delivery driver
+C: I just got robbed, I'm a delivery driver.
+D: Are you hurt?
+C: No. They took the food and my phone and my cash. I'm using a customer's phone.
+D: How many people?
+C: Two. One had a knife. They were waiting at the address, it was a fake order.
+D: Which way did they go?
+C: Into the apartments, building C I think.
+C: I'm okay. I just want my phone back, my whole life's on there.
+
+=== p36 | p | neighbor's dog attacked caller's cat; neighbor threatening
+C: My neighbor's pit bull just killed my cat and now he's threatening me.
+D: Are you hurt?
+C: No. I'm fine. I yelled at him and he came over the fence and said he'd beat me.
+D: Where is he now?
+C: In his yard yelling. The dog is loose again too.
+D: Did he hit you?
+C: He pushed me. Just once. I'm not hurt.
+
+=== p37 | p | teen caller home alone, someone knocking, no neglect (parents at work, kid is 16)
+C: There's someone at the door who keeps knocking and trying the handle.
+D: Are you home alone?
+C: Yeah, my parents are at work, I'm sixteen. I didn't open it.
+D: Good. Did they say anything?
+C: They said they're from the gas company but they don't have a uniform. And there's another guy by the car.
+D: Do you see the car?
+C: A gray van, no logo.
+C: Now they're going around to the side of the house.
+
+=== p38 | p | road worker reports copper theft
+C: I'm with the utility company, somebody's stealing copper wire off the poles out here.
+D: Are they there now?
+C: Two guys with a bucket truck, it's not one of ours. They've cut down a whole span.
+D: Any weapons?
+C: Not that I can see. One of them told me to mind my business.
+D: Where exactly are you?
+C: Out on the county road past the quarry.
+
+=== p39 | p | violent ex-employee threats at workplace
+C: A guy we fired yesterday is in our lobby and he's yelling that someone's going to pay.
+D: Does he have a weapon?
+C: I can't see one. He's got a backpack and he won't let anyone look in it.
+D: How many people are in the building?
+C: About forty. We've told everybody to stay in their offices.
+D: Where are you?
+C: I'm the receptionist, I'm in the back room now with the door shut.
+
+=== p40 | p | assault reported after the fact, caller okay, wants report
+C: I was jumped walking home about twenty minutes ago. I'm home now.
+D: Are you injured?
+C: I've got a scraped knee and my jaw hurts, but I'm okay. I don't need an ambulance.
+D: Okay. Did they take anything?
+C: My wallet and my headphones.
+D: How many?
+C: Three guys. They came out from behind the dumpster at the laundromat.
+D: Would you recognize them?
+C: One of them for sure. He had a tattoo on his neck, like a star.

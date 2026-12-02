@@ -1,0 +1,384 @@
+# Social-services-only calls: no crime, no weapon, nobody hurt. Some are hard
+# negatives for police: strangers, odd behavior, loud yelling, but no threat.
+
+=== s01 | s | suicidal talk by text, no weapon, no injury
+C: My best friend just texted me that she doesn't want to be here anymore.
+D: Okay. Did she say she's going to hurt herself?
+C: She said she's tired of everything and everyone would be better off. She's not answering now.
+D: Do you know where she is?
+C: At her apartment, she lives alone. I'm on my way there, I'm like ten minutes out.
+D: Does she have any weapons, any guns, anything like that?
+C: No, she hates guns. She's been really depressed since she lost her job.
+D: Has she taken anything, pills, anything she mentioned?
+C: She didn't say that. She just said goodbye and I love you. That's not like her.
+D: Has she ever tried to hurt herself before?
+C: Not that I know of. She was seeing a therapist but she stopped going.
+C: Please, I just need someone to check on her. I don't know what to do.
+
+=== s02 | s | elderly man confused, wandering, not hurt
+C: There's an older man walking in the road in his pajamas and he doesn't know where he lives.
+D: Is he hurt at all?
+C: No, he seems okay, he's just cold. He's barefoot.
+D: Can he tell you his name?
+C: He says his name is {m}. He keeps asking for his wife and saying he has to get to work.
+D: Is he in the road now?
+C: I got him onto the sidewalk, I gave him my jacket. He's very polite, he's just confused.
+D: Does he have anything on him, like a bracelet or an ID?
+C: There's a bracelet, let me see. It says memory impaired and a phone number.
+C: He keeps saying the bus is late. There's no bus that comes here.
+
+=== s03 | s | homeless woman, freezing night, refuses nothing, needs shelter
+C: There's a woman sleeping in the bus shelter and it's supposed to get down to like ten degrees tonight.
+D: Is she awake? Is she responding?
+C: Yes, I talked to her. She's awake, she's talking, she says she's fine but she just has a blanket.
+D: Does she seem injured or sick?
+C: No, she just seems really cold. She said the shelter on Fourth was full.
+D: Is she willing to go somewhere warm?
+C: She said yes if somebody can take her. She has a cart with all her stuff and she doesn't want to leave it.
+C: I gave her my coffee. I just didn't want to drive past.
+
+=== s04 | s | neighbor elderly woman not seen for days, mail piling up
+C: I'm worried about my neighbor, I haven't seen her in four days and her mail is piling up.
+D: How old is she?
+C: In her eighties. She lives alone. Usually she's out on the porch every morning.
+D: Have you knocked?
+C: I knocked and called her phone. I can hear the TV on inside but she doesn't answer.
+D: Does she have family?
+C: A son in another state. I don't have his number.
+D: Do you know of any health problems?
+C: She's been getting more forgetful. Last week she asked me the same question three times.
+C: Her car hasn't moved. I don't want to break a window or anything.
+
+=== s05 | s | child left home alone, young kids
+C: I think there are two little kids alone in the apartment next to mine.
+D: What makes you think they're alone?
+C: They've been crying for like two hours and I knocked and the little girl opened the door. She says mommy went to the store this morning.
+D: How old are they?
+C: Maybe five and two. The little one is just in a diaper.
+D: Are they hurt?
+C: No, they look okay. The apartment smells bad though and the girl says she's hungry.
+D: Do you know the mom?
+C: Barely. I see her sometimes. I've seen the kids alone before, like on the balcony.
+C: I have them in my place now, I gave them crackers. Is that okay?
+
+=== s06 | s | adult son with schizophrenia off meds, not violent
+C: My son has schizophrenia and he stopped taking his medication and he's not making any sense.
+D: Is he being violent or threatening anybody?
+C: No, no, he's not violent. He's just talking to people who aren't there and he hasn't slept in three days.
+D: Is he hurting himself in any way?
+C: No. He's pacing and he's covered all the windows with foil because he says they're watching him.
+D: Does he have any weapons?
+C: No. I locked up the knives anyway, just in case, but he's never been like that.
+D: How old is he?
+C: Thirty-one. He lives with me.
+C: His caseworker's office is closed. I don't want the police to scare him, he gets scared really easily.
+
+=== s07 | s | hoarding, elderly, unsafe living, no fire
+C: I'm a home health aide and I need someone to come look at my client's house, I'm really worried about her.
+D: Is she hurt?
+C: No, she's okay right now. But the house is full of garbage to the ceiling, she can barely get to the bathroom, there's no heat.
+D: Does she live alone?
+C: Yes, she's seventy-eight. She won't let me throw anything out. She hasn't eaten a real meal in days.
+D: Is there any smell of gas or anything like that?
+C: No gas. There's rotten food and the cats, there's a lot of cats.
+C: I don't think she can take care of herself anymore. I just don't know who to call.
+
+=== s08 | s | panic attack caller, alone, no medical complaint after calming
+C: I can't breathe, I can't, I feel like I'm dying, I keep thinking I'm dying.
+D: Okay. I'm right here with you. Are you having chest pain?
+C: No. No. It's, I have panic attacks, I have them, but this one's really bad.
+D: Okay. I want you to breathe with me. In through your nose.
+C: Okay. Okay.
+D: Out through your mouth. Good. Again.
+C: Okay. It's a little better.
+D: Are you hurt at all? Did you take anything?
+C: No. Nothing. I just got a call that my dad's in hospice and I just lost it.
+D: Is anyone with you?
+C: No. I'm alone. I don't want to be alone tonight.
+C: I don't need an ambulance. I just need somebody to talk to. Is there somebody I can talk to?
+
+=== s09 | s | teen runaway on bus, kicked out, no violence now
+C: I'm a bus driver, there's a girl on my bus who says she ran away from home and she has nowhere to go.
+D: How old is she?
+C: She says fourteen. She's been riding back and forth since noon.
+D: Is she hurt?
+C: She's not hurt. She says she can't go back because her mom's boyfriend yells at her and her mom kicked her out.
+D: Is she willing to talk to someone?
+C: She says yes, but she doesn't want to go home.
+C: She hasn't eaten. I gave her a granola bar. I'm at the end of the line at the depot.
+
+=== s10 | s | woman in grief, ex-husband died, says she can't go on but no plan
+C: I don't know why I'm calling. I just, my husband died two weeks ago.
+D: I'm so sorry. Are you safe right now?
+C: I'm at home. I'm safe. I just haven't eaten, I can't sleep, I can't get out of bed.
+D: Are you thinking about hurting yourself?
+C: Sometimes I think it would be easier if I just didn't wake up. But I wouldn't do anything. I have my cat.
+D: Do you have anything at home you could hurt yourself with?
+C: No. No guns, nothing like that.
+D: Is there anyone who could be with you?
+C: My kids are far away. I didn't want to worry them.
+C: I just need somebody to tell me what to do.
+
+=== s11 | s | man shouting at nobody on street, not threatening
+C: There's a guy on the corner shouting at the traffic lights. I don't think he's dangerous but he seems really out of it.
+D: Is he threatening anyone?
+C: No, nobody's near him. He's yelling about the government and the radio in his teeth.
+D: Is he in the road?
+C: He's on the curb. He stepped off once but came back.
+D: Does he seem hurt or sick?
+C: He doesn't seem hurt. He doesn't have shoes. He's been there since this morning, I work across the street.
+C: I just think he needs help, like real help, not to get arrested.
+
+=== s12 | s | student says roommate hasn't left room in a week, stopped eating
+C: I'm calling about my roommate. She hasn't left her room in a week and she's not eating.
+D: Is she responsive? Can you talk to her?
+C: She'll answer through the door. She says she's fine, just leave her alone.
+D: Has she said anything about hurting herself?
+C: Last night she said what's the point of anything. She's been crying a lot.
+D: Are there any pills or anything like that in her room?
+C: I don't think so. She stopped going to class. Her parents keep calling me.
+C: The RA said to call you. I didn't know if this was a 911 thing.
+
+=== s13 | s | elderly couple, wife caregiver overwhelmed, husband dementia, no injury
+C: I can't do this anymore. My husband has Alzheimer's and he won't let me give him his pills and he keeps trying to leave.
+D: Is anyone hurt?
+C: No. He's not hurt. He grabbed my arm but he didn't hurt me, he doesn't know what he's doing.
+D: Where is he now?
+C: He's sitting in his chair now. He calmed down.
+D: Do you need an ambulance for either of you?
+C: No. No ambulance. I'm just so tired. I haven't slept in two days.
+D: Is there anyone who helps you?
+C: We had a nurse but the insurance stopped paying.
+C: I'm eighty. I can't lift him if he falls.
+
+=== s14 | s | person living in car with kids, school counselor calling
+C: I'm a school counselor, I just found out one of our students and her mom have been living in their car.
+D: Are they safe right now?
+C: They're in the school parking lot. Mom is in the car. Nobody's hurt.
+D: How many children?
+C: Just the one, she's nine. Mom lost her apartment last month.
+D: Is anyone sick?
+C: The girl has had a cough but she says she's okay.
+C: The mom is embarrassed, she didn't want anybody to know. She's open to help, she just doesn't know where to go.
+
+=== s15 | s | veteran caller, PTSD flashbacks, no weapon, wants to talk
+C: Yeah, I'm, uh, I'm a vet. I'm having a real bad night.
+D: Okay. I'm glad you called. Are you safe right now?
+C: Yeah, I'm in my truck. I'm parked. Fireworks set me off.
+D: Are you thinking about hurting yourself?
+C: No. No, not that. I just can't get my heart to slow down. I keep seeing stuff.
+D: Do you have any weapons with you?
+C: No. I gave my guns to my brother last year, for this reason. I'm not doing that.
+D: That's good. Do you have someone you can call?
+C: My counselor, but it's two in the morning.
+C: I just didn't want to be by myself in my head.
+
+=== s16 | s | man drunk on porch of a stranger, harmless, wants to go home but can't
+C: There's a drunk man asleep on my porch steps.
+D: Is he breathing okay? Can you wake him?
+C: Yeah, he woke up. He's talking. He says he lives on Birch but I don't know him.
+D: Is he threatening you?
+C: No, he keeps apologizing. He's really nice actually. He just can't stand up very well.
+D: Is he hurt?
+C: He doesn't look hurt. He says he's been sleeping outside since his wife kicked him out.
+C: He's not bothering me, I just don't want him to freeze.
+
+=== s17 | s | young mom postpartum, overwhelmed, scared of her thoughts, baby safe
+C: I just had a baby a month ago and I'm scared I'm not okay.
+D: Is the baby safe right now?
+C: Yes, she's asleep in her crib. She's fine. I'd never hurt her.
+D: Okay. Are you safe?
+C: I keep crying. I haven't slept. I keep having these thoughts that I'm a bad mom.
+D: Are you thinking about hurting yourself?
+C: No. I don't think so. I just, I don't recognize myself.
+D: Is anyone with you?
+C: My husband's at work till eleven.
+C: My doctor said call if it got bad. It's after hours.
+
+=== s18 | s | neighbor reports adult with disability being neglected by family
+C: I want to report my neighbor, there's a man with a disability who lives there and I think they're not taking care of him.
+D: Is he in danger right now?
+C: He's sitting outside on the porch in the rain again. They leave him out there for hours.
+D: Is he hurt?
+C: No. He's just wet and cold. He can't really talk. He uses a wheelchair.
+D: Is anyone home with him?
+C: The car's there. They just don't come out.
+C: It's been going on for months. Today he's been out there since lunch.
+
+=== s19 | s | caller hearing voices, scared, calling for herself
+C: Hi, I, the voices are really loud tonight and I don't know what to do.
+D: Okay. I'm here. What's your name?
+C: {f}. They keep telling me things. I'm scared.
+D: Are they telling you to hurt yourself or anyone else?
+C: No. They're just mean. They say I'm stupid.
+D: Are you safe where you are?
+C: I'm at home. I'm on the floor in the kitchen.
+D: Do you take any medication?
+C: I'm supposed to. My prescription ran out last week and I couldn't get to the pharmacy.
+C: I don't want to go to jail. I didn't do anything.
+D: You're not in trouble. Nobody's going to arrest you.
+
+=== s20 | s | elderly mother without heat, self-neglect
+C: My mother lives alone and she just told me she hasn't had the heat on all winter.
+D: Is she safe right now?
+C: She's in the house. It's forty-eight degrees in there. She says she can't afford it.
+D: Is she sick or hurt?
+C: She's coughing a little, she says she's fine. She's wearing three sweaters.
+D: Where are you?
+C: I'm two hours away. I'm calling because I can't get there tonight.
+C: She's too proud to ask anybody for anything.
+
+=== s21 | s | man at bridge, looking at water, not on edge, not hurt, passerby concerned
+C: There's a man standing on the bridge looking down at the river and he's been there a long time.
+D: Is he on the outside of the railing?
+C: No, he's on the walkway side. He's just leaning on it.
+D: Did you talk to him?
+C: I asked if he was okay and he said he's just thinking about stuff. He was crying.
+D: Did he say anything about jumping or hurting himself?
+C: He said nobody would notice if he was gone. That's what worried me.
+D: Is he still there?
+C: Yeah. I'm staying near him. I'm not leaving.
+
+=== s22 | s | teen says parent drinks all day, kids not fed, no violence
+C: My mom's been drinking all day and she's passed out on the couch.
+D: Is she breathing okay?
+C: Yeah, she's snoring. She does this a lot.
+D: How old are you?
+C: Twelve. I have a little brother, he's six.
+D: Are you guys hurt?
+C: No. We're just hungry. There's no food in the fridge.
+D: Is there anyone else at home?
+C: No. My dad doesn't live with us.
+C: I don't want her to get in trouble. I just don't know how to make dinner.
+
+=== s23 | s | elderly man calls 911 lonely, no emergency, but at risk (doesn't eat)
+C: Hello? I'm sorry to bother you. I don't have an emergency exactly.
+D: That's okay, sir. What's going on?
+C: I fell asleep and I woke up and I didn't know what day it was. I haven't talked to anybody in a long time.
+D: Are you hurt? Did you fall?
+C: No. No fall. I'm in my chair.
+D: Do you have food at home?
+C: Some crackers. My daughter used to bring groceries but she moved.
+C: I just wanted to hear somebody's voice. Is that terrible?
+D: It's not terrible at all.
+
+=== s24 | s | woman sleeping in laundromat with child, not hurt, needs place
+C: There's a woman and a little boy who've been in the laundromat all night.
+D: Are they hurt?
+C: No. They're just sitting in the chairs sleeping. I'm the attendant, I'm closing up.
+D: Did you talk to her?
+C: She said they got evicted and she's waiting until morning to call her caseworker.
+D: How old is the boy?
+C: Maybe three.
+C: I don't want to kick them out in the cold but I have to lock up.
+
+=== s25 | s | autistic adult melting down at store, mom caller, not violent
+C: My son is having a meltdown at the grocery store and people are staring and someone said they'd call the cops.
+D: Is he hurting himself or anyone else?
+C: No, he's rocking and yelling, he's autistic, the noise got to be too much.
+D: How old is he?
+C: Twenty-four. He's big but he's not violent, he's never been.
+D: Is he safe where he is?
+C: He's sitting on the floor in the cereal aisle. I'm with him.
+C: I'm calling first because I don't want somebody to show up with guns and scare him.
+
+=== s26 | s | grandmother raising grandkids, can't cope, kids safe
+C: I'm raising my three grandkids and I just can't, I can't do it anymore, I need help.
+D: Is everybody safe right now?
+C: Yes. The kids are asleep. Nobody's hurt.
+D: Okay. Are you thinking about hurting yourself?
+C: No, Lord no. I'm just worn out. My daughter's in rehab and I'm seventy and I have diabetes.
+D: Do you have food and everything you need tonight?
+C: We have food. It's the money. And they need things for school and I can't.
+C: I didn't know who else to call. I'm sorry.
+
+=== s27 | s | coworker says employee talking about not wanting to live, at work, no plan
+C: One of my employees just told me he's been thinking about ending his life.
+D: Is he with you right now?
+C: He's in my office. I told him I was going to get him help and he said okay.
+D: Did he say how?
+C: He said he's thought about it but he doesn't have a plan. He said he's been feeling that way for months.
+D: Does he have anything with him that he could use?
+C: No, nothing. He's just sitting there.
+C: He's a good guy. His divorce just went through.
+
+=== s28 | s | man living in car in church lot, refuses ambulance
+C: There's a man who's been living in his car in our church parking lot for three days.
+D: Is he okay? Is he responding?
+C: Yes. I took him some soup. He's polite. He says he's between places.
+D: Is he sick or hurt?
+C: He says his diabetes is acting up because he can't keep his insulin cold.
+D: Does he need an ambulance?
+C: He says no. He says he just needs a fridge and a place to stay.
+C: We want to help him but we don't know the right people to call.
+
+=== s29 | s | teen girl texted she cut herself before, no current injury, mom worried
+C: I just found my daughter's journal and she's been writing about wanting to die.
+D: Where is your daughter right now?
+C: She's in her room. She doesn't know I read it.
+D: Is she hurt right now?
+C: No, I just checked on her, she's on her phone. She has old scars on her arm I never noticed.
+D: Did she write about a plan?
+C: She wrote that she thinks about it every day. There's no plan, it's just, it's a lot.
+C: She's fifteen. I'm her mother and I didn't see it.
+
+=== s30 | s | elderly man found sitting in mall after closing, confused
+C: I'm mall security, there's an older gentleman who's still here after we closed and he doesn't know how he got here.
+D: Is he hurt?
+C: No. He's sitting on a bench. He's calm.
+D: Does he know his name or where he lives?
+C: He knows his name. He thinks it's 1975. He's asking for his mother.
+D: Any ID?
+C: He has a wallet with an address across town. There's no car keys.
+C: He's a sweet guy, he's just lost.
+
+=== s31 | s | caller's adult sister bipolar manic, spending all money, no threat
+C: My sister's in a manic episode and she's been up for four days and she just quit her job and is trying to sell her house.
+D: Is she violent or threatening anyone?
+C: No. She's just talking really fast and she won't stop. She thinks she's going to be a millionaire.
+D: Is she hurting herself?
+C: Not physically. She hasn't eaten. She's bipolar, she stopped her lithium.
+D: Where is she now?
+C: At her place. I'm here with her. She's on the phone with a real estate agent right now.
+C: I don't want her to get arrested. She needs to see a doctor.
+
+=== s32 | s | man found sleeping in ATM vestibule, banker calling, no threat
+C: I'm opening the bank and there's a man sleeping in the ATM lobby.
+D: Is he awake?
+C: I woke him up. He's okay, he's packing his bag.
+D: Is he threatening you at all?
+C: No, he apologized. He's older, he has a walker. He said the shelter wouldn't take him because of the walker.
+D: Is he hurt?
+C: No, he's just stiff. He says he's okay.
+C: I don't want to throw him out, I want to know if there's somewhere for him.
+
+=== s33 | s | caller's father after stroke left alone by agency, no injury
+C: The home care agency didn't send anyone today and my dad can't get out of bed by himself.
+D: Is your dad hurt?
+C: No, he's okay, he's in bed. He's been there since last night. He needs to be changed and he needs his meds.
+D: Is he having any trouble breathing or anything new?
+C: No, nothing new. He had a stroke last year, he can't use his left side.
+D: Where are you?
+C: I'm at work two hours away. I can't get there until tonight.
+C: The agency isn't answering. I just need someone to go there.
+
+=== s34 | s | woman says she is being evicted tomorrow, has nowhere to go, children, despair
+C: They're evicting us tomorrow and I have three kids and nowhere to go.
+D: Is everybody safe tonight?
+C: Tonight, yes. We're in the apartment. Tomorrow the marshal comes at nine.
+D: Is anyone hurt or sick?
+C: No. I'm just, I've called everybody, every shelter, everybody's full.
+D: Are you thinking about hurting yourself?
+C: No. I'd never leave my kids. I just don't know what to do.
+C: I know this isn't what 911 is for.
+
+=== s35 | s | man in crisis on phone, says wants to die, has no means, at hospital parking lot
+C: I just got out of the ER and they let me go and I still want to die.
+D: Okay. I'm glad you called back. Where are you?
+C: In the parking lot of the hospital. In my car.
+D: Do you have anything with you that you could hurt yourself with?
+C: No. They took my belt even. I don't have anything.
+D: Have you taken anything?
+C: No.
+D: Will you stay on the line with me?
+C: Yeah. I don't really want to die. I just don't know how to keep going.

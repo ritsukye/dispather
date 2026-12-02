@@ -1,0 +1,370 @@
+# Police + social services: a crisis or vulnerable person AND a threat,
+# weapon, crime or danger from another person. Nobody needs medical care.
+
+=== ps01 | p,s | suicidal with gun, no injury
+C: My husband locked himself in the garage and he has his pistol and he says he's going to end it.
+D: Is anyone hurt right now?
+C: No, not yet. I can hear him crying in there.
+D: Has he fired the gun?
+C: No. He's just saying he's done, he can't do it anymore.
+D: Is anyone else in the house?
+C: Our kids, they're nine and eleven, they're upstairs.
+D: I want you to take the kids and go to a neighbor's house.
+C: I don't want to leave him. He lost the business, everything.
+D: I understand. It's safer for you and the kids to be out of the house right now.
+C: Okay. Okay. I'm getting them.
+
+=== ps02 | p,s | DV happening, children present, no injuries
+C: My boyfriend is going crazy, he's breaking everything and my kids are here.
+D: Has he hurt anyone?
+C: Not yet, he threw the TV and he's punching walls. He grabbed my neck earlier but let go.
+D: Where are the kids?
+C: In their room, they're three and six. They're screaming.
+D: Is he armed?
+C: He has a knife in the kitchen drawer. He keeps saying he's going to get it.
+D: Can you and the kids get out of the house?
+C: He's between us and the door.
+C: I want to leave him. I need somewhere to go with my babies, I can't come back here.
+
+=== ps03 | p,s | psychotic man threatening neighbors with bat
+C: The guy upstairs is swinging a baseball bat in the hallway screaming that we're all demons.
+D: Has he hit anyone?
+C: He hit my door. He smashed the hallway light.
+D: Do you know him?
+C: He's lived here a year. He's usually quiet. His mom said he has bipolar and he's off his meds.
+D: Where is he now?
+C: Still in the hallway. He's banging on the old lady's door across from me.
+D: Is she home?
+C: I think so. She's in her nineties.
+C: He doesn't sound like himself. He sounds terrified actually.
+
+=== ps04 | p,s | child disclosed abuse, abuser in home
+C: I'm a teacher, one of my students just told me her stepdad hits her with a belt.
+D: Is she with you now?
+C: Yes, she's in my classroom. School ends in an hour and she's supposed to go home on the bus.
+D: Does she have any visible injuries?
+C: She showed me bruises on the back of her legs. Old ones, she says she's okay, it doesn't hurt now.
+D: How old is she?
+C: Eight.
+C: She's begging me not to send her home. He picks her up from the bus stop.
+D: Don't let her get on the bus.
+
+=== ps05 | p,s | teen threatening suicide with knife, has also threatened family
+C: My son has a knife and he says he's going to kill himself and anybody who comes near him.
+D: Where is he?
+C: In the backyard. He's sixteen. He's been in and out of the hospital for depression.
+D: Has he cut himself?
+C: No. He's holding it to his wrist and pacing.
+D: Has he hurt anyone?
+C: He swung it at his brother when he went out there. He didn't touch him. His brother's inside.
+D: Keep everyone inside and away from him.
+C: He keeps saying he doesn't want to be here. I'm watching him through the window.
+
+=== ps06 | p,s | elder abuse by grandson, stealing money and threatening
+C: My grandson's been taking my money and he just told me if I tell anybody he'll put me in a home.
+D: Is he there with you right now?
+C: He's in the other room. He's been drinking.
+D: Has he hurt you?
+C: He pushes me sometimes. Today he took my debit card and my car keys. I'm not hurt.
+D: How old are you, ma'am?
+C: Eighty-four.
+D: Do you feel safe in the house right now?
+C: No. I'm scared to go to sleep with him here.
+C: He's my own blood. I don't want him in jail, I just want him to stop.
+
+=== ps07 | p,s | DV victim at gas station, fled, asks for shelter
+C: I just got out of the house. My husband said he was going to kill me.
+D: Where are you now?
+C: At the gas station on Route 9. I'm in the bathroom.
+D: Are you hurt?
+C: No, I ran before he could. He had his hunting rifle out.
+D: Is he following you?
+C: I don't know. He might be. He tracks my phone.
+D: Do you have children?
+C: They're at my mom's tonight, thank God.
+C: I need to go somewhere he can't find me. I've been trying to leave for two years.
+
+=== ps08 | p,s | person in crisis smashing car windows on street
+C: There's a woman out here smashing car windows with a rock and screaming.
+D: Is anyone hurt?
+C: No, she's just going car to car. She's screaming that her kids were taken.
+D: Is she threatening people?
+C: She threw a rock at a guy who yelled at her. Missed him.
+D: Can you describe her?
+C: Thirties, no shoes, pink sweatshirt. She looks like she hasn't slept in days.
+C: She's crying, she seems really, really not okay. Somebody needs to help her.
+
+=== ps09 | p,s | child neglect plus parent high with drugs, parent aggressive
+C: My neighbor is high on something and her baby's been screaming for hours.
+D: Did you go over there?
+C: I knocked and she opened the door and cussed me out and said she'd beat me if I came back.
+D: Did you see the baby?
+C: Yeah, in a dirty diaper on the floor. There's needles on the table, I saw them.
+D: Does she seem like she needs medical help?
+C: No, she's up and walking, she's just out of it and angry.
+C: That baby can't be more than a year old.
+
+=== ps10 | p,s | drunk brother with gun, suicidal, threatens rival
+C: My brother is in his apartment with a gun and says if police come he'll make them shoot him.
+D: Has he fired it?
+C: No. He called me to say goodbye. He sounds drunk.
+D: Is anyone with him?
+C: His girlfriend left this morning. That's what this is about.
+D: Has he threatened anyone else?
+C: He said he'd shoot the guy she left him for. He knows where he lives.
+D: Where are you?
+C: Outside his building. I'm not going in.
+C: He's not a bad person. He's just, he's had a terrible year.
+
+=== ps11 | p,s | teen sexting extortion, threatening self-harm
+C: Someone is blackmailing my son online and now he says he wants to die.
+D: Is your son hurt?
+C: No, he's sitting with me. He's crying.
+D: Tell me about the blackmail.
+C: Someone pretending to be a girl got pictures from him and now they want five hundred dollars or they'll send them to everyone.
+D: Did he say how he'd hurt himself?
+C: He said he'd rather be dead than have people see. He's thirteen.
+C: I took his phone. I have the messages. I don't know who this person is.
+
+=== ps12 | p,s | mentally ill man trespassing in house, believes it's his
+C: There's a man in my house who says he lives here.
+D: Do you know him?
+C: No! I came home and he was sitting in my living room. He says it's his house and I'm the intruder.
+D: Did he threaten you?
+C: He told me to get out or he'd make me. He's not holding anything.
+D: Where are you now?
+C: In my car in the driveway.
+C: He seemed really confused. Like he really believed it. He was talking to my lamp.
+
+=== ps13 | p,s | DV, caller's sister held by boyfriend, sister texts for help; kids involved
+C: My sister just texted me help, he's not letting me leave, and her kids are with her.
+D: Do you know where she is?
+C: At their apartment, on Westover. He takes her phone away, I don't know how she sent it.
+D: Has he hurt her before?
+C: Yes. Last year she had a black eye. She said she fell. She's been trying to get out.
+D: Any weapons in the home?
+C: He has a gun. He shows it off.
+C: She texted again: please don't call, he'll know. What do I do?
+
+=== ps14 | p,s | homeless man threatening customers with stick, intoxicated, in crisis
+C: There's a homeless guy in front of the coffee shop swinging a stick at people.
+D: Has he hit anyone?
+C: He hit a lady's bag. He's yelling that people are poisoning him.
+D: Does he seem drunk or high?
+C: Maybe. He seems mostly just sick in the head, like really scared.
+D: Is he still there?
+C: Yeah, he's sitting on the curb now with the stick across his knees.
+C: We see him every day, he's usually fine, he just says hi.
+
+=== ps15 | p,s | elderly woman with dementia locked in by caregiver
+C: My mother's caregiver locks her in her bedroom when she goes out.
+D: Is your mother locked in right now?
+C: Yes. I came by and the door is padlocked from the outside and the caregiver isn't here.
+D: Is your mother hurt?
+C: She's talking through the door. She's upset. She says she has to go to the bathroom.
+D: Do you have a key?
+C: No. I'm going to break the lock.
+C: I pay this woman. I had no idea. My mom has dementia, she can't tell anybody.
+
+=== ps16 | p,s | teen threatening parents with knife during mental health crisis
+C: My daughter is fifteen and she's holding a kitchen knife and she won't put it down.
+D: Has she hurt anyone?
+C: No. She's screaming that we're trying to poison her. She hasn't slept in days.
+D: Is she pointing it at anyone?
+C: At me and her dad. We backed out of the kitchen.
+D: Is she cutting herself?
+C: No. She's just holding it, shaking.
+C: She's never been like this. She was fine last month.
+
+=== ps17 | p,s | child abuse witnessed in parking lot
+C: A man just slapped a little boy really hard in the parking lot and threw him in the car.
+D: Is the boy hurt?
+C: He was crying, his face was red. I couldn't see more.
+D: Is the car still there?
+C: Yes. The man's yelling at him inside the car. Now he's hitting the backseat.
+D: Can you get the plate?
+C: Yes, I'm writing it down. Blue Malibu.
+D: How old is the boy?
+C: Five maybe.
+
+=== ps18 | p,s | DV, victim calls herself, no injuries, kids present, wants protective order + shelter
+C: I need help. My husband has been threatening me all night and he says he'll take the kids.
+D: Is he there now?
+C: He's sleeping. He's passed out drunk. I'm in the car with the kids in the driveway.
+D: Did he hurt you?
+C: He threw a plate at me. It missed. He's done worse.
+D: How many children?
+C: Two. They're in the backseat with their blankets.
+C: I want to leave tonight but I don't have any money and nowhere to go.
+
+=== ps19 | p,s | man in psychiatric crisis took neighbor's dog, threatens to hurt it
+C: The guy next door took my dog and he says he's going to drown it because it's possessed.
+D: Where is he now?
+C: In his backyard by the pool. He's holding her by the collar.
+D: Is he threatening you?
+C: He said if I come over the fence he'll put me in the pool too.
+D: Do you know if he has any history?
+C: His wife said he's been having a breakdown. She left with the kids last week.
+C: He's talking like a preacher. He's not making sense.
+
+=== ps20 | p,s | vulnerable adult being exploited, held at house
+C: I think my cousin is being held at a house. She has a developmental disability.
+D: What makes you think she's being held?
+C: She called me crying from someone else's phone. She said these people took her check and won't let her leave.
+D: Do you know the address?
+C: She described it, a green house by the train tracks. I think I know where.
+D: Is she hurt?
+C: She said no but they yell at her and lock the door.
+C: She's thirty but she's more like a kid. She trusts everybody.
+
+=== ps21 | p,s | parent says teen son high, violent, punching walls, mom scared; no injury
+C: My son is high on something and he's punching holes in the walls and threatening me.
+D: Has he hit you?
+C: He shoved me. I'm okay.
+D: How old is he?
+C: Seventeen. He's bigger than me.
+D: Do you know what he took?
+C: I found pills in his room. He's been using since last year. I've been trying to get him into treatment.
+D: Any weapons?
+C: He has a pocket knife.
+C: I'm locked in my bedroom. I love him but I'm afraid of him.
+
+=== ps22 | p,s | suicidal man on overpass threatening to jump, traffic not affected yet
+C: There's a man standing on the outside of the railing on the walking bridge over the tracks.
+D: Is he talking to anyone?
+C: I'm talking to him. He says if anybody comes near him he'll jump.
+D: Is anyone else near him?
+C: A few people. I told them to stay back.
+D: Is he holding onto anything?
+C: The railing. He's crying. He keeps saying his kids hate him.
+C: A train just went under. He looked at it. Please hurry.
+
+=== ps23 | p,s | elderly man abused by son, son shoves him, still there
+C: My son is screaming at me and he just shoved me into the wall.
+D: Are you hurt, sir?
+C: No. My shoulder's sore. I don't need an ambulance.
+D: Where is your son?
+C: In the kitchen. He's taking money out of my wallet.
+D: Does he live with you?
+C: He moved back in. He's on drugs. He's been taking my pain pills.
+C: I'm afraid if I call they'll make him leave and he'll have nowhere. But I can't live like this.
+
+=== ps24 | p,s | woman in crisis threatening to drive car into building
+C: My friend is in her car in the parking lot of her ex's job saying she's going to drive it through the front window.
+D: Is she in the car now?
+C: Yes, engine's running. She's on the phone with me on the other line.
+D: Has she hurt anyone?
+C: No. She's crying. She's saying she has nothing left to live for.
+D: Are there people near the front of the building?
+C: There's people going in and out. It's a busy office.
+C: She's not like this. She just found out about the affair today.
+
+=== ps25 | p,s | foster child ran away, found with older adult, grooming suspected
+C: My foster daughter ran away last night and I just found out she's at a man's apartment.
+D: How old is she?
+C: Thirteen. He's like twenty-five. She met him online.
+D: Do you know the address?
+C: She sent me her location by accident. It's the Riverside apartments.
+D: Is she in danger right now?
+C: She says she's fine and she's not coming home. She says he loves her.
+C: Her caseworker isn't answering. She's been through so much already.
+
+=== ps26 | p,s | man with dementia threatening wife with cane
+C: My dad has dementia and he thinks my mom is a stranger and he's swinging his cane at her.
+D: Has he hit her?
+C: He hit her arm. She says she's okay, she doesn't need anything.
+D: Where is she now?
+C: She's locked in the bathroom. I'm on speaker with her and I'm driving over.
+D: Is he hurting himself?
+C: No. He's yelling for her to get out of his house.
+C: He's never been violent. He was a pastor for forty years.
+
+=== ps27 | p,s | teen locked out by father holding belt
+C: The kid next door is outside crying, his dad locked him out and threw his stuff on the lawn.
+D: How old is he?
+C: Fourteen. His dad's on the porch yelling he'll beat him if he comes back.
+D: Is the boy hurt?
+C: He says no. He's got no shoes on. It's freezing.
+D: Is the dad armed?
+C: He's holding a belt.
+C: The kid's in my garage now. He doesn't want to go back there.
+
+=== ps28 | p,s | woman stalked by ex, very fearful, wants safety planning, kids
+C: My ex has been following me for weeks and I just saw him outside my kids' daycare.
+D: Is he still there?
+C: He's in his truck across the street. I'm inside with the director.
+D: Does he have any court order against him?
+C: I have a temporary one. He's not allowed within five hundred feet.
+D: Has he threatened you?
+C: He said if he can't have the kids nobody can.
+C: I'm afraid to go home. He knows where we live.
+
+=== ps29 | p,s | woman in psychosis grabbing kids at playground
+C: There's a woman at the playground screaming at the kids that she's going to take them.
+D: Has she touched any kids?
+C: She grabbed a little girl's arm and the mom pulled her away.
+D: Is she still there?
+C: She's walking around the slide yelling about the devil. She's talking to herself.
+D: Any weapons?
+C: She's carrying a broken umbrella and swinging it.
+C: The parents are getting the kids out. She seems really sick, honestly.
+
+=== ps30 | p,s | caller's sister high on meth, threatening with machete, in crisis
+C: My sister's high on meth and she's waving a machete saying people are in the walls.
+D: Has she hurt anyone?
+C: No. She cut up the couch. She's screaming at the walls.
+D: Who's in the house?
+C: Me and my grandma. I got grandma in the car.
+D: Is your sister hurting herself?
+C: No. She's not cutting herself. She's just terrified, she thinks they're coming for her.
+C: She needs rehab, she needs a hospital, not jail. But she's scaring me.
+
+=== ps31 | p,s | child abuse - toddler with unexplained bruises, babysitter caller, dad threatening
+C: I'm a babysitter and the little boy I watch has bruises all over his back.
+D: Is he hurt right now? Does he need medical attention?
+C: He's playing, he seems okay, they're older bruises, yellow ones.
+D: Did he say how he got them?
+C: He said daddy got mad. He's three.
+D: Is the father there now?
+C: He just called and said he's coming to pick him up early. He sounded angry.
+C: I don't want to give him back. Am I allowed to not give him back?
+
+=== ps32 | p,s | sex worker trafficked, calling from motel
+C: Please, I need help, I'm in a motel and the man who brought me here won't let me leave.
+D: Are you hurt?
+C: No. He took my ID and my phone. This is the motel phone. He went out.
+D: Do you know the name of the motel?
+C: It's by the airport, it has a blue sign, room 114.
+D: How old are you?
+C: Nineteen. I'm not from here.
+C: He'll be back soon. He said if I tried anything he'd hurt my family.
+
+=== ps33 | p,s | domestic fight between adult siblings, one is suicidal and armed with a bottle
+C: My brother is threatening to cut me with a broken bottle and then himself.
+D: Has he cut anyone?
+C: No. He smashed the bottle on the counter. He's crying and screaming.
+D: Where are you?
+C: I'm in the hallway, he's in the kitchen.
+D: Has he been drinking?
+C: All day. He just got out of rehab two weeks ago.
+C: He says nobody would care if he was gone. I care. I'm his sister.
+
+=== ps34 | p,s | grandmother reports daughter neglecting and threatening grandkids
+C: My daughter's been on a bender and she's screaming at her kids and threatening to hit them with a spoon.
+D: Are the kids hurt?
+C: Not right now. They're scared. They called me.
+D: How old are the kids?
+C: Seven and ten. They're hiding in the closet. They're on FaceTime with me.
+D: Is she armed?
+C: Just the spoon. She threw a glass at the wall.
+C: I'm three hours away. Somebody needs to get them out of there.
+
+=== ps35 | p,s | person with autism detained by store security, very distressed, security threatening
+C: Store security grabbed my son and they're holding him in the back and he's freaking out.
+D: Is he hurt?
+C: No, but they're holding his arms and he's screaming. He's autistic, he doesn't like to be touched.
+D: Why did they stop him?
+C: They say he took a candy bar. He didn't understand he had to pay.
+D: Is he being violent?
+C: He kicked one of them when they grabbed him. Now they say they're pressing charges.
+C: He's twenty but he's like a six-year-old. He doesn't understand what's happening.
