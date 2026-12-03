@@ -34,6 +34,8 @@ Text only. Everything is meant to run in Google Colab.
                                scores on the human-consensus test calls (0-49), saves the chosen model
       predict.py               labels new transcripts with a saved model
       compare_training_sets.py same setup, different training sets (e.g. v1 vs v1+v2)
+      train_ensemble.py        v2 model: averages 7 setups, thresholds tuned on held-out AI calls only
+                               (no real call used for any choice); saves dispather_ensemble.joblib
     notebooks/
       colab_baseline.ipynb     clone + run the baseline in Colab, load real calls
       label_real_calls.ipynb   hand-label real calls, saves to Google Drive
@@ -59,6 +61,12 @@ Text only. Everything is meant to run in Google Colab.
    v1+v2=synthetic/ai_calls_v1.csv+synthetic/ai_calls_v2.csv`. Human check of the AI labels:
    `python synthetic/review_sheet.py make synthetic/ai_calls_v2.csv review.xlsx`, then
    `python synthetic/review_sheet.py apply synthetic/ai_calls_v2.csv review.xlsx ai_calls_v2_reviewed.csv`.
+
+8. Ensemble trained without peeking at any real call: `python model/train_ensemble.py DATA_DIR`.
+   It averages seven setups and tunes one threshold per label on held-out AI calls (split by template,
+   held-out calls rewritten into long real-call form without the dispatcher's "paramedics are on the way"
+   line). On the human-consensus calls 0-49 it scores micro F1 0.74 / macro 0.57 (v0-style model: 0.58 / 0.27);
+   medical recall goes from 0.11 to 0.68. Use it with `python model/predict.py DATA_DIR/dispather_ensemble.joblib ...`.
 
 See [baseline/README.md](baseline/README.md) for details and open questions.
 

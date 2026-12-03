@@ -139,6 +139,42 @@ class DispatherModel:
         return out
 
 
+class DispatherEnsemble(DispatherModel):
+    """Average the probabilities of several setups (see ENSEMBLE_SETUPS).
+
+    Used when held-out AI calls can't reliably tell which single setup will do
+    best on real calls: averaging avoids picking one and is usually at least as
+    good as the typical member. Same interface as DispatherModel.
+    """
+
+    def __init__(self, cfgs=None, thresholds=None):
+        super().__init__({}, thresholds)
+        self.cfgs = [dict(c) for c in (cfgs or ENSEMBLE_SETUPS)]
+        self.cfg = {"ensemble": self.cfgs}
+        self.members = []
+
+    def fit(self, texts, Y):
+        self.members = [DispatherModel(c).fit(texts, Y) for c in self.cfgs]
+        return self
+
+    def predict_proba(self, texts):
+        return np.mean([m.predict_proba(texts) for m in self.members], axis=0)
+
+
+# Every text / features / scoring combination except full text with word+char
+# chunks (the slowest one); the same seven setups model/train_ensemble.py was
+# validated with.
+ENSEMBLE_SETUPS = [
+    {"text": "full", "features": "word", "scoring": "whole"},
+    {"text": "caller_only", "features": "word", "scoring": "whole"},
+    {"text": "caller_only", "features": "word+char", "scoring": "whole"},
+    {"text": "caller_only", "features": "word", "scoring": "chunks"},
+    {"text": "full", "features": "word+char", "scoring": "whole"},
+    {"text": "caller_only", "features": "word+char", "scoring": "chunks"},
+    {"text": "full", "features": "word", "scoring": "chunks"},
+]
+
+
 # ---------------------------------------------------------------- thresholds
 def tune_thresholds(Y, proba, grid=THRESHOLD_GRID):
     """Per label, the threshold with the best F1 on (Y, proba). Labels with no
@@ -157,14 +193,26 @@ def tune_thresholds(Y, proba, grid=THRESHOLD_GRID):
 
 # ---------------------------------------------------------------- save / load
 def save(model, path):
-    joblib.dump({"cfg": model.cfg, "thresholds": model.thresholds, "labels": model.labels,
-                 "pipe": model.pipe}, path)
+    d = {"cfg": model.cfg, "thresholds": model.thresholds, "labels": model.labels}
+    if isinstance(model, DispatherEnsemble):
+        d["members"] = [{"cfg": m.cfg, "pipe": m.pipe} for m in model.members]
+    else:
+        d["pipe"] = model.pipe
+    joblib.dump(d, path)
     with open(os.path.splitext(path)[0] + "_thresholds.json", "w", encoding="utf-8") as f:
         json.dump({"cfg": model.cfg, "thresholds": model.thresholds}, f, indent=2)
 
 
 def load(path):
     d = joblib.load(path)
-    m = DispatherModel(d["cfg"], d["thresholds"])
-    m.labels, m.pipe = d["labels"], d["pipe"]
+    if "members" in d:
+        m = DispatherEnsemble([x["cfg"] for x in d["members"]], d["thresholds"])
+        for x in d["members"]:
+            mm = DispatherModel(x["cfg"])
+            mm.pipe = x["pipe"]
+            m.members.append(mm)
+    else:
+        m = DispatherModel(d["cfg"], d["thresholds"])
+        m.pipe = d["pipe"]
+    m.labels = d["labels"]
     return m
