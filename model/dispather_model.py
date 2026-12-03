@@ -31,11 +31,13 @@ import re
 import joblib
 import numpy as np
 from sklearn.calibration import CalibratedClassifierCV
+from sklearn.decomposition import TruncatedSVD
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score
 from sklearn.multiclass import OneVsRestClassifier
 from sklearn.pipeline import FeatureUnion, make_pipeline
+from sklearn.preprocessing import Normalizer
 from sklearn.svm import LinearSVC
 
 LABELS = ["police", "social_services", "fire", "medical", "traffic", "general_update"]
@@ -101,7 +103,13 @@ def build_pipeline(cfg):
                                       method="sigmoid", cv=3)
     else:
         raise ValueError(f"unknown clf {cfg['clf']!r}")
-    return make_pipeline(feats, OneVsRestClassifier(base))
+    steps = [feats]
+    if cfg.get("svd"):
+        # Truncated SVD on TF-IDF (latent semantic analysis, the sparse-matrix form of PCA):
+        # projects documents onto the top-k singular directions so words used in similar
+        # contexts share components; rows are re-normalized to unit length afterwards.
+        steps += [TruncatedSVD(n_components=cfg["svd"], random_state=0), Normalizer(copy=False)]
+    return make_pipeline(*steps, OneVsRestClassifier(base))
 
 
 class DispatherModel:
