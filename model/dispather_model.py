@@ -30,11 +30,13 @@ import re
 
 import joblib
 import numpy as np
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score
 from sklearn.multiclass import OneVsRestClassifier
 from sklearn.pipeline import FeatureUnion, make_pipeline
+from sklearn.svm import LinearSVC
 
 LABELS = ["police", "social_services", "fire", "medical", "traffic", "general_update"]
 
@@ -89,8 +91,17 @@ def build_pipeline(cfg):
                                                        sublinear_tf=True, min_df=2))])
     else:
         raise ValueError(f"unknown features {cfg['features']!r}")
-    clf = OneVsRestClassifier(LogisticRegression(C=cfg["C"], max_iter=3000, class_weight="balanced"))
-    return make_pipeline(feats, clf)
+    if cfg.get("clf", "logreg") == "logreg":
+        base = LogisticRegression(C=cfg["C"], max_iter=3000, class_weight="balanced")
+    elif cfg["clf"] == "svm":
+        # Linear SVM (hinge loss, max margin). It has no probabilities, so Platt
+        # scaling (a sigmoid fit on its scores, 3-fold CV on the training calls)
+        # turns its scores into probabilities that can be averaged and thresholded.
+        base = CalibratedClassifierCV(LinearSVC(C=cfg.get("svm_C", 0.5), class_weight="balanced"),
+                                      method="sigmoid", cv=3)
+    else:
+        raise ValueError(f"unknown clf {cfg['clf']!r}")
+    return make_pipeline(feats, OneVsRestClassifier(base))
 
 
 class DispatherModel:
@@ -189,6 +200,39 @@ def tune_thresholds(Y, proba, grid=THRESHOLD_GRID):
         best = np.flatnonzero(f == f.max())[-1]
         th[l] = float(grid[best])
     return th
+
+
+def bayes_threshold(miss_cost, false_alarm_cost=1.0):
+    """Bayes minimum-risk cutoff for calibrated probabilities (Bayesian decision theory):
+    say yes when p * miss_cost > (1 - p) * false_alarm_cost, i.e. p > fa / (fa + miss)."""
+    return false_alarm_cost / (false_alarm_cost + miss_cost)
+
+
+def tune_thresholds_cost(Y, proba, miss_cost, false_alarm_cost=1.0, grid=THRESHOLD_GRID):
+    """Per label, the threshold with the lowest total cost (misses * miss_cost[label] +
+    false alarms * false_alarm_cost) on (Y, proba). This is the empirical version of
+    bayes_threshold, used because the probabilities are not calibrated for real calls.
+    Ties go to the higher threshold."""
+    Y = np.asarray(Y)
+    th = {}
+    for i, l in enumerate(LABELS):
+        if Y[:, i].sum() == 0:
+            th[l] = 0.5
+            continue
+        y = Y[:, i].astype(bool)
+        cost = np.array([miss_cost[l] * np.sum(y & (proba[:, i] < t)) +
+                         false_alarm_cost * np.sum(~y & (proba[:, i] >= t)) for t in grid])
+        best = np.flatnonzero(cost == cost.min())[-1]
+        th[l] = float(grid[best])
+    return th
+
+
+ENSEMBLE_SVM_SETUPS = [
+    {"text": "caller_only", "features": "word", "scoring": "whole", "clf": "svm"},
+    {"text": "caller_only", "features": "word+char", "scoring": "whole", "clf": "svm"},
+    {"text": "caller_only", "features": "word", "scoring": "chunks", "clf": "svm"},
+    {"text": "full", "features": "word", "scoring": "chunks", "clf": "svm"},
+]
 
 
 # ---------------------------------------------------------------- save / load

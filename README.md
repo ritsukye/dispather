@@ -67,6 +67,10 @@ Text only. Everything is meant to run in Google Colab.
    held-out calls rewritten into long real-call form without the dispatcher's "paramedics are on the way"
    line). On the human-consensus calls 0-49 it scores micro F1 0.74 / macro 0.57 (v0-style model: 0.58 / 0.27);
    medical recall goes from 0.11 to 0.68. Use it with `python model/predict.py DATA_DIR/dispather_ensemble.joblib ...`.
+   Options: `--members logreg+svm` adds four calibrated linear SVMs (Ch 5); `--objective cost` picks each
+   threshold by Bayes minimum risk (lecture 12) with the miss / false-alarm costs in `config.yaml`
+   (`decision_costs`). With both, calls 0-49 score micro F1 0.79 and cost per call 1.74 (plain ensemble: 0.74,
+   2.48); medical recall 0.81.
 
 See [baseline/README.md](baseline/README.md) for details and open questions.
 
