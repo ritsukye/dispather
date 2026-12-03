@@ -9,7 +9,7 @@ together with [`GUIDE.md`](GUIDE.md), which still defines every label.
 
 | Calls | Annotator | Method |
 |---|---|---|
-| 0–49 | Divya and Sarah, then consensus | Both labeled on their own, then settled disagreements (`labels_consensus_v2.csv`) |
+| 0–49 | Sarah and Divya, then consensus | Sarah labeled manually and Divya used AI-assisted human annotation, each on their own; disagreements were then settled together (`labels_consensus_v2.csv`). So 0–49 isn't two purely manual annotations. |
 | 50–283 | Divya | **AI-assisted human annotation** (this document) |
 | 284–517 | Sarah | Planned as manual human annotation. At the team's request, AI-assisted proposals were also prepared (same process) as a provisional stand-in and a second opinion for Sarah; they are **not** Sarah's labels. |
 
@@ -119,9 +119,12 @@ kept in the reconciled files (`claude_codes`, `chatgpt_codes`, `chatgpt_reason`,
 **Final status (2026-12-03):** a project member (Divya) reviewed the reconciled
 classifications for both batches (50–283 and 284–517) and approved them at the batch level
 with no revisions. The final label set is `data/final_eval_v1/eval_labels_final_518.csv`.
-Calls 0–49 are independent manual consensus labels; **the remaining 468 are AI-assisted and
-human-reviewed, not independently manually annotated.** Per-call `review_status` in the
+Calls 0–49 are consensus labels from two first-pass annotations (Sarah: manual; Divya: AI-assisted
+human annotation); **the remaining 468 are AI-assisted and human-reviewed, not independently
+manually annotated.** Per-call `review_status` in the
 approved copies records that batch approval; the original reconciled files are unchanged.
+
+**Note on the 518 calls:** many models have been scored on them, their text was used in adaptation experiments and their errors were inspected, so they are an *external development/evaluation set*, not a pristine untouched test set. Results on them are exploratory external evidence.
 
 The combined **provisional** 518-call set (`data/provisional_eval_v1/`) puts the 0–49
 consensus together with both reconciled batches. Only 50 of its rows are human-reviewed,
@@ -170,7 +173,7 @@ Model predictions are never written into these label files.
   (382 of 468) got no extra scrutiny, and both models can share the same blind spots.
 - **Unequal methods across ranges.** 50–283 (AI-assisted) and 284–517 (manual)
   were labeled differently, which could differ systematically (e.g. the AI may
-  apply `s` or `g` rules more or less literally). Only 0–49 has two independent
+  apply `s` or `g` rules more or less literally). Only 0–49 has two separate (one manual, one AI-assisted)
   annotators, so agreement can't be measured on the split ranges. It is worth
   having both people label a small random sample from each range on their own,
   then compare.
@@ -188,8 +191,8 @@ Model predictions are never written into these label files.
 
 ## How to describe this in the report
 
-> Calls 0–49 were labeled independently by both annotators and settled by
-> consensus. Calls 50–283 were labeled by one annotator with AI assistance: a
+> Calls 0–49 were labeled separately by two annotators, one manually and one with
+> AI-assisted human annotation, and settled by consensus. Calls 50–283 were labeled by one annotator with AI assistance: a
 > large language model proposed labels, short summaries and uncertainty flags
 > from the transcript text, the labeling guide and the consensus examples, and
 > the annotator reviewed and approved or corrected every call. Calls 284–517 were
