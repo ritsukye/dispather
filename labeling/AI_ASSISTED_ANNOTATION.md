@@ -1,6 +1,7 @@
-# AI-assisted annotation of calls 50–283 (Divya's range)
+# AI-assisted annotation of calls 50–517
 
-This file explains how the AI-assisted proposals for calls 50–283 were made,
+This file explains how the AI-assisted proposals for calls 50–517 were made
+(50–283 first, then 284–517 at the team's request),
 how they are reviewed, and what they can and can't be trusted for. Read it
 together with [`GUIDE.md`](GUIDE.md), which still defines every label.
 
@@ -10,7 +11,7 @@ together with [`GUIDE.md`](GUIDE.md), which still defines every label.
 |---|---|---|
 | 0–49 | Divya and Sarah, then consensus | Both labeled on their own, then settled disagreements (`labels_consensus_v2.csv`) |
 | 50–283 | Divya | **AI-assisted human annotation** (this document) |
-| 284–517 | Sarah | Manual human annotation (not touched by this process) |
+| 284–517 | Sarah | Planned as manual human annotation. At the team's request, AI-assisted proposals were also prepared (same process) as a provisional stand-in and a second opinion for Sarah; they are **not** Sarah's labels. |
 
 ## What "AI-assisted" means here
 
@@ -33,8 +34,8 @@ The real calls are the **test set**, so their labels must not depend on the mode
   (`data/proposed_labels_divya_50-283.csv` and the `_review.xlsx` workbook). The
   baseline notebook loads `labels_*.csv` from the data folder, so a proposal
   can't be loaded as a reference label by accident.
-- **Sarah's range (284–517) was not read, labeled or changed**, and no existing
-  label file, dataset or model file was changed.
+- **No existing label file, dataset or model file was overwritten.** Every
+  reconciled or proposed file is new, and `labels_claude_284-517.csv` is kept as is.
 - Like every other label file, the proposal files sit in the git-ignored `data/` folder.
 
 When reporting results, keep three things apart: (1) reference labels (human
@@ -65,10 +66,12 @@ as ground truth unless approved), and (3) model predictions.
 - Count only needs the call **shows**. No `m` just because someone *could* be hurt (consensus #25).
 - Officers backing up a purely medical call doesn't add `p` (consensus #37).
 - Break-in or burglary with no injury → `p` only (consensus #39, #44, #47).
-- Fire responding next to EMS → `f` + `m`, flagged, as in consensus #6, #8, #19.
-  (The first pass missed this in 15 calls: 62, 84, 90, 119, 135, 141, 163, 174, 192,
-  195, 203, 223, 248, 249, 269. They were corrected afterwards. A passing mention of
-  the fire department, such as a greeting, doesn't count.)
+- **Fire (final rule, set during reconciliation):** a purely medical call where the fire
+  department only acts as EMS → `m` only (consensus #13, #40, both unflagged). A violent
+  multi-agency scene with fire dispatched alongside police and medics → `f` kept, flagged
+  (#6, #14). A crash scene with fire responding → `f` flagged (#8). (An earlier pass added
+  `f` to every call where fire responded; reconciliation removed it from the purely medical
+  ones.)
 - People trapped in a fire → treated as a shown casualty need (consensus #48). Calls where this is the only reason for `m` are flagged.
 - Overdose / substance emergency → `m` + `s` (GUIDE).
 - Suicidal person with a weapon → `s` + `p` (GUIDE). Strange behavior that is threatening → `p` + `s`; not threatening → `s`.
@@ -95,12 +98,38 @@ If the team turns any of these into a rule, GUIDE.md says to agree on it
 together, bump the version and relabel the affected calls. The `uncertainty_reason`
 column makes those calls easy to find.
 
+## Independent cross-check and reconciliation
+
+After the proposals were made, ChatGPT independently labeled each batch from the
+redacted transcripts (`data/transcripts_*_*.csv`: names, phone numbers, addresses,
+dates of birth and plates removed; no labels or predictions included), GUIDE.md and
+the 0–49 consensus. Its recommendations were then compared with Claude's:
+
+| Batch | Agree | Uncertainty only | Category disagreements |
+|---|---|---|---|
+| 50–283 | 182 | 2 | 50 |
+| 284–517 | 200 | 4 | 30 |
+
+Claude reconciled every disagreement by re-reading the transcript and applying GUIDE v1
+and the consensus rules, recording the reason. Overall 23 decisions followed Claude,
+52 followed ChatGPT and 5 combined both. Both AIs' codes and ChatGPT's reasons are
+kept in the reconciled files (`claude_codes`, `chatgpt_codes`, `chatgpt_reason`,
+`reconciled_from`, `reconciliation_reason`). **Nothing is marked human-approved.**
+
+The combined **provisional** 518-call set (`data/provisional_eval_v1/`) puts the 0–49
+consensus together with both reconciled batches. Only 50 of its rows are human-reviewed,
+so results on calls 50–517 must be reported as provisional; see that folder's README.
+Model predictions are never written into these label files.
+
 ## Files
 
 | File | What it is | In git? |
 |---|---|---|
 | `data/proposed_labels_divya_50-283.csv` | One row per call: proposed codes, 0/1 label columns, `unsure`, `summary`, `uncertainty_reason`, plus blank `review_status`, `final_codes`, `reviewer_notes` | No (`data/` is ignored) |
 | `data/proposed_labels_divya_50-283_review.xlsx` | The same content as a workbook: how-to, flagged calls first, all calls, label counts | No |
+| `data/proposed_labels_{divya_50-283,sarah_284-517}_reconciled.csv` / `_review.xlsx` | Reconciled proposals for each batch, with both AIs' codes and reasons; disagreements sheet first | No |
+| `data/provisional_eval_v1/` | The combined 518-call **provisional** label set, its build report and a README (labels only, no predictions) | No |
+| `data/transcripts_*_*.csv` | Redacted transcripts used for the ChatGPT cross-check (no labels) | No |
 | `labeling/finalize_review.py` | Turns the reviewed CSV into a **new** labels file in the usual format | Yes |
 | `labeling/AI_ASSISTED_ANNOTATION.md` | This document | Yes |
 
@@ -130,6 +159,8 @@ column makes those calls easy to find.
 - **Anchoring bias.** Seeing a proposal first can pull the reviewer toward it,
   especially on borderline calls. Reading the transcript before the proposal,
   and paying closest attention to flagged calls, helps but doesn't remove this.
+- **Two AIs agreeing isn't verification.** Calls where Claude and ChatGPT agreed
+  (382 of 468) got no extra scrutiny, and both models can share the same blind spots.
 - **Unequal methods across ranges.** 50–283 (AI-assisted) and 284–517 (manual)
   were labeled differently, which could differ systematically (e.g. the AI may
   apply `s` or `g` rules more or less literally). Only 0–49 has two independent
