@@ -66,6 +66,9 @@ as ground truth unless approved), and (3) model predictions.
 - Officers backing up a purely medical call doesn't add `p` (consensus #37).
 - Break-in or burglary with no injury → `p` only (consensus #39, #44, #47).
 - Fire responding next to EMS → `f` + `m`, flagged, as in consensus #6, #8, #19.
+  (The first pass missed this in 15 calls: 62, 84, 90, 119, 135, 141, 163, 174, 192,
+  195, 203, 223, 248, 249, 269. They were corrected afterwards. A passing mention of
+  the fire department, such as a greeting, doesn't count.)
 - People trapped in a fire → treated as a shown casualty need (consensus #48). Calls where this is the only reason for `m` are flagged.
 - Overdose / substance emergency → `m` + `s` (GUIDE).
 - Suicidal person with a weapon → `s` + `p` (GUIDE). Strange behavior that is threatening → `p` + `s`; not threatening → `s`.
@@ -133,7 +136,7 @@ column makes those calls easy to find.
   annotators, so agreement can't be measured on the split ranges. It is worth
   having both people label a small random sample from each range on their own,
   then compare.
-- **Flag rate.** 99 of 234 proposals (42%) are flagged, compared with 13 of 50 in
+- **Flag rate.** 110 of 234 proposals (47%) are flagged, compared with 13 of 50 in
   the consensus. The flags are meant to be generous. They show where the guide is
   unclear, not where the AI was guessing at random.
 - **Prior knowledge.** Some calls are well-known public incidents, so the model
