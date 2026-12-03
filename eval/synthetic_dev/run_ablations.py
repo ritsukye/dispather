@@ -85,6 +85,15 @@ def weights(y, mode):
     return {0: 1.0, 1: float(w if mode == "balanced" else np.sqrt(w))}
 
 
+class Constant:
+    """Stand-in when a training split has only one class for a label (whole groups carry some labels)."""
+    def __init__(self, v):
+        self.v = float(v)
+
+    def predict_proba(self, X):
+        return np.column_stack([np.full(X.shape[0], 1 - self.v), np.full(X.shape[0], self.v)])
+
+
 class ExpModel:
     def __init__(self, cfg):
         self.cfg = cfg
@@ -101,6 +110,9 @@ class ExpModel:
                 q = np.asarray(Xb[Y[:, i] == 0].sum(0)).ravel() + 1
                 r = np.log((p / p.sum()) / (q / q.sum()))
                 self.r.append(r)
+                if Y[:, i].min() == Y[:, i].max():
+                    self.clfs.append(Constant(Y[0, i]))
+                    continue
                 self.clfs.append(LogisticRegression(C=c["C"], max_iter=3000, class_weight=weights(Y[:, i], c["class_weight"]))
                                  .fit(Xb.multiply(r).tocsr(), Y[:, i]))
             return self
@@ -114,6 +126,9 @@ class ExpModel:
         self.clfs = []
         for i in range(Y.shape[1]):
             y, cw = Y[:, i], weights(Y[:, i], c["class_weight"])
+            if y.min() == y.max():
+                self.clfs.append(Constant(y[0]))
+                continue
             if c["clf"] == "logreg":
                 m = LogisticRegression(C=c["C"], max_iter=3000, class_weight=cw)
             elif c["clf"] == "svm":
@@ -158,7 +173,9 @@ def calibrate(kind, p_in, y_in):
     """Per-label calibration map fitted on inner out-of-fold probabilities."""
     maps = []
     for i in range(p_in.shape[1]):
-        if kind == "sigmoid":
+        if y_in[:, i].min() == y_in[:, i].max():
+            maps.append(lambda p, v=float(y_in[0, i]): np.full(len(p), v))
+        elif kind == "sigmoid":
             z = logit(np.clip(p_in[:, i], 1e-6, 1 - 1e-6)).reshape(-1, 1)
             lr = LogisticRegression(C=1e6, max_iter=1000).fit(z, y_in[:, i])
             maps.append(lambda p, lr=lr: lr.predict_proba(logit(np.clip(p, 1e-6, 1 - 1e-6)).reshape(-1, 1))[:, 1])
