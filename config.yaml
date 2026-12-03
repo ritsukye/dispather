@@ -26,3 +26,28 @@ paths:
 guide_version: v1
 
 labels: [police, social_services, fire, medical, traffic, general_update]
+
+# Hand-label files merged into the real-call test set by eval/build_eval_set.py.
+# Each file covers one range of call_ids; together they must cover 0-517 once.
+eval_set:
+  n_calls: 518
+  output: labels_eval_v1.csv
+  sources:
+    - {file: labels_consensus_v2.csv, calls: [0, 49], source: consensus, human: true}
+    - {file: proposed_labels_divya_50-283.csv, calls: [50, 283], source: divya_ai_assisted}
+    - {file: labels_claude_284-517.csv, calls: [284, 517], source: claude}
+
+# AI-written practice calls used for training (synthetic/generate_ai_calls.py).
+ai_calls:
+  file: ai_calls_v1.csv
+  model: claude-opus-5-5
+  n_calls: 2000
+  # v2 (synthetic/make_ai_calls_v2.py): longer, messier calls for police vs social services.
+  # Train on v1 + v2 together; see model/compare_training_sets.py.
+  v2_file: ai_calls_v2.csv
+
+# Plan step 6 (model/compare_models.py): how the real calls are split.
+# dev = everything else (AI-assisted labels, 50-517): picks thresholds and the setup.
+# test = these sources only (human consensus, 0-49): never used for any choice.
+improve:
+  test_sources: [consensus]

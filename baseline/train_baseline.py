@@ -61,7 +61,7 @@ def per_label_table(Y_true, Y_pred):
 
 def main(data_path, report_path):
     df = pd.read_csv(data_path)
-    X, Y = df["text"].values, df[LABELS].values
+    X, Y = df["text"].to_numpy(dtype=object), df[LABELS].values
     groups = df["template"].values if "template" in df else np.arange(len(df))
     sections = [f"# Dispather baseline report\n\nData: `{data_path}` ({len(df)} transcripts)\n",
                 "Label counts: " + ", ".join(f"{l} {int(df[l].sum())}" for l in LABELS) + "\n"]
