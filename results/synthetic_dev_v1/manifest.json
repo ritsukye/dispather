@@ -1,0 +1,68 @@
+{
+  "suite": "synthetic_dev_v1",
+  "real_calls_read": false,
+  "inputs": {
+    "synthetic/ai_calls_v1.csv": "773d8e3e7e3af3ac301fa0322cf0b80bfaa769295912fd4d0516eea6b1aa50b9",
+    "synthetic/ai_calls_v2.csv": "322247b8b39d58d9696cb8396e667e556897e92af599f068a24ccfe892e1102c"
+  },
+  "n_calls": 2421,
+  "n_template_stems": 209,
+  "near_duplicate_merges": 13,
+  "n_groups": 196,
+  "largest_group": 150,
+  "near_duplicate_cosine": 0.5,
+  "short_call_words": 150,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_folds": 5,
+  "lines_removed_by_cleaning": 1565,
+  "home_only_filler_questions": [
+    "Are there any dogs at the address?",
+    "Are there any weapons in the home?",
+    "Can you get the door unlocked for them?",
+    "Can you turn the porch light on for me?",
+    "Do you know if there's a gate code?",
+    "Is it a two story or one story?",
+    "Is that a house or an apartment building?",
+    "Is the TV on? I want you to turn it down so I can hear you.",
+    "Is the front door unlocked?",
+    "Is there any parking out front?",
+    "What does the outside of the building look like?"
+  ],
+  "fold_sizes": {
+    "s0": [
+      485,
+      485,
+      484,
+      483,
+      484
+    ],
+    "s1": [
+      485,
+      485,
+      484,
+      483,
+      484
+    ],
+    "s2": [
+      485,
+      485,
+      484,
+      483,
+      484
+    ]
+  },
+  "label_rates": {
+    "police": 0.511,
+    "social_services": 0.307,
+    "fire": 0.177,
+    "medical": 0.455,
+    "traffic": 0.158,
+    "general_update": 0.08
+  },
+  "test_text_median_words": 288,
+  "train_text_median_words": 41
+}

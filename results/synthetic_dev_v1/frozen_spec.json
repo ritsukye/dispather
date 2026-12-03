@@ -1,0 +1,37 @@
+{
+  "frozen_spec": {
+    "text": "full",
+    "features": "word+char",
+    "scoring": "chunks_max",
+    "clf": "nbsvm",
+    "C": 10.0,
+    "svm_C": 0.5,
+    "class_weight": "balanced",
+    "threshold": "bayes",
+    "calibration": "sigmoid",
+    "train_frac": 1.0
+  },
+  "reason": "the stacked changes pass the adoption rule",
+  "adopted_per_axis": {
+    "features": "word+char",
+    "text/scoring": "chunks max",
+    "LR C": "LR C=10.0",
+    "classifier": "NB-SVM (NB-weighted LR)",
+    "threshold": "max-F1 (inner)",
+    "calibration": "Platt + Bayes cutoff"
+  },
+  "baseline": {
+    "text": "full",
+    "features": "word",
+    "scoring": "whole",
+    "clf": "logreg",
+    "C": 4.0,
+    "svm_C": 0.5,
+    "class_weight": "balanced",
+    "threshold": "0.5",
+    "calibration": "none",
+    "train_frac": 1.0
+  },
+  "adoption_rule": "see run_ablations.py docstring",
+  "real_calls_used": false
+}

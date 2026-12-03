@@ -1,0 +1,67 @@
+setting,label,precision,recall,f1,support,predicted_positive,model
+synthetic random split (80/20),police,1.0,1.0,1.0,103,103,v0
+synthetic random split (80/20),social_services,1.0,1.0,1.0,72,72,v0
+synthetic random split (80/20),fire,1.0,1.0,1.0,93,93,v0
+synthetic random split (80/20),medical,1.0,1.0,1.0,135,135,v0
+synthetic random split (80/20),traffic,1.0,1.0,1.0,138,138,v0
+synthetic random split (80/20),general_update,1.0,1.0,1.0,76,76,v0
+synthetic grouped split (5-fold by template),police,0.5854545454545454,0.312015503875969,0.40707964601769914,516,275,v0
+synthetic grouped split (5-fold by template),social_services,0.8538011695906432,0.7002398081534772,0.769433465085639,417,342,v0
+synthetic grouped split (5-fold by template),fire,1.0,0.4436781609195402,0.6146496815286624,435,193,v0
+synthetic grouped split (5-fold by template),medical,0.524822695035461,0.10898379970544919,0.18048780487804877,679,141,v0
+synthetic grouped split (5-fold by template),traffic,0.9595687331536388,0.5545171339563862,0.702862783810464,642,371,v0
+synthetic grouped split (5-fold by template),general_update,1.0,0.44360902255639095,0.6145833333333334,399,177,v0
+real calls 0-49 (consensus),police,1.0,0.275,0.43137254901960786,40,11,v0
+real calls 0-49 (consensus),social_services,0.6,0.3333333333333333,0.42857142857142855,9,5,v0
+real calls 0-49 (consensus),fire,1.0,0.3,0.46153846153846156,10,3,v0
+real calls 0-49 (consensus),medical,0.0,0.0,0.0,37,0,v0
+real calls 0-49 (consensus),traffic,0.0,0.0,0.0,3,0,v0
+real calls 0-49 (consensus),general_update,0.0,0.0,0.0,0,0,v0
+real calls 0-517 (all),police,0.9772727272727273,0.22994652406417113,0.3722943722943723,374,88,v0
+real calls 0-517 (all),social_services,0.38461538461538464,0.2777777777777778,0.3225806451612903,108,78,v0
+real calls 0-517 (all),fire,0.92,0.25274725274725274,0.39655172413793105,91,25,v0
+real calls 0-517 (all),medical,1.0,0.0110803324099723,0.021917808219178082,361,4,v0
+real calls 0-517 (all),traffic,0.8,0.08695652173913043,0.1568627450980392,46,5,v0
+real calls 0-517 (all),general_update,0.0,0.0,0.0,12,1,v0
+"real calls 50-517 (AI-assisted, reviewed)",police,0.974025974025974,0.2245508982035928,0.36496350364963503,334,77,v0
+"real calls 50-517 (AI-assisted, reviewed)",social_services,0.3698630136986301,0.2727272727272727,0.313953488372093,99,73,v0
+"real calls 50-517 (AI-assisted, reviewed)",fire,0.9090909090909091,0.24691358024691357,0.3883495145631068,81,22,v0
+"real calls 50-517 (AI-assisted, reviewed)",medical,1.0,0.012345679012345678,0.024390243902439025,324,4,v0
+"real calls 50-517 (AI-assisted, reviewed)",traffic,0.8,0.09302325581395349,0.16666666666666666,43,5,v0
+"real calls 50-517 (AI-assisted, reviewed)",general_update,0.0,0.0,0.0,12,1,v0
+real calls 0-49 (consensus),police,1.0,0.8,0.8888888888888888,40,32,ensemble_lr
+real calls 0-49 (consensus),social_services,0.6363636363636364,0.7777777777777778,0.7,9,11,ensemble_lr
+real calls 0-49 (consensus),fire,0.5294117647058824,0.9,0.6666666666666666,10,17,ensemble_lr
+real calls 0-49 (consensus),medical,1.0,0.6756756756756757,0.8064516129032258,37,25,ensemble_lr
+real calls 0-49 (consensus),traffic,0.25,0.6666666666666666,0.36363636363636365,3,8,ensemble_lr
+real calls 0-49 (consensus),general_update,0.0,0.0,0.0,0,11,ensemble_lr
+real calls 0-517 (all),police,0.9639344262295082,0.786096256684492,0.865979381443299,374,305,ensemble_lr
+real calls 0-517 (all),social_services,0.5327868852459017,0.6018518518518519,0.5652173913043478,108,122,ensemble_lr
+real calls 0-517 (all),fire,0.45348837209302323,0.8571428571428571,0.5931558935361216,91,172,ensemble_lr
+real calls 0-517 (all),medical,0.926923076923077,0.667590027700831,0.7761674718196457,361,260,ensemble_lr
+real calls 0-517 (all),traffic,0.33,0.717391304347826,0.4520547945205479,46,100,ensemble_lr
+real calls 0-517 (all),general_update,0.09803921568627451,0.8333333333333334,0.17543859649122806,12,102,ensemble_lr
+"real calls 50-517 (AI-assisted, reviewed)",police,0.9597069597069597,0.7844311377245509,0.8632619439868204,334,273,ensemble_lr
+"real calls 50-517 (AI-assisted, reviewed)",social_services,0.5225225225225225,0.5858585858585859,0.5523809523809524,99,111,ensemble_lr
+"real calls 50-517 (AI-assisted, reviewed)",fire,0.44516129032258067,0.8518518518518519,0.5847457627118644,81,155,ensemble_lr
+"real calls 50-517 (AI-assisted, reviewed)",medical,0.9191489361702128,0.6666666666666666,0.7728085867620751,324,235,ensemble_lr
+"real calls 50-517 (AI-assisted, reviewed)",traffic,0.33695652173913043,0.7209302325581395,0.45925925925925926,43,92,ensemble_lr
+"real calls 50-517 (AI-assisted, reviewed)",general_update,0.10989010989010989,0.8333333333333334,0.1941747572815534,12,91,ensemble_lr
+real calls 0-49 (consensus),police,1.0,0.85,0.918918918918919,40,34,ensemble_lr_svm_cost
+real calls 0-49 (consensus),social_services,0.5333333333333333,0.8888888888888888,0.6666666666666666,9,15,ensemble_lr_svm_cost
+real calls 0-49 (consensus),fire,0.47619047619047616,1.0,0.6451612903225806,10,21,ensemble_lr_svm_cost
+real calls 0-49 (consensus),medical,0.967741935483871,0.8108108108108109,0.8823529411764706,37,31,ensemble_lr_svm_cost
+real calls 0-49 (consensus),traffic,0.3333333333333333,0.6666666666666666,0.4444444444444444,3,6,ensemble_lr_svm_cost
+real calls 0-49 (consensus),general_update,0.0,0.0,0.0,0,7,ensemble_lr_svm_cost
+real calls 0-517 (all),police,0.9558359621451105,0.8101604278074866,0.8769898697539797,374,317,ensemble_lr_svm_cost
+real calls 0-517 (all),social_services,0.4482758620689655,0.7222222222222222,0.5531914893617021,108,174,ensemble_lr_svm_cost
+real calls 0-517 (all),fire,0.3778801843317972,0.9010989010989011,0.5324675324675324,91,217,ensemble_lr_svm_cost
+real calls 0-517 (all),medical,0.88125,0.7811634349030471,0.8281938325991189,361,320,ensemble_lr_svm_cost
+real calls 0-517 (all),traffic,0.4,0.6956521739130435,0.5079365079365079,46,80,ensemble_lr_svm_cost
+real calls 0-517 (all),general_update,0.109375,0.5833333333333334,0.18421052631578946,12,64,ensemble_lr_svm_cost
+"real calls 50-517 (AI-assisted, reviewed)",police,0.950530035335689,0.8053892215568862,0.8719611021069692,334,283,ensemble_lr_svm_cost
+"real calls 50-517 (AI-assisted, reviewed)",social_services,0.44025157232704404,0.7070707070707071,0.5426356589147286,99,159,ensemble_lr_svm_cost
+"real calls 50-517 (AI-assisted, reviewed)",fire,0.3673469387755102,0.8888888888888888,0.51985559566787,81,196,ensemble_lr_svm_cost
+"real calls 50-517 (AI-assisted, reviewed)",medical,0.8719723183391004,0.7777777777777778,0.8221859706362153,324,289,ensemble_lr_svm_cost
+"real calls 50-517 (AI-assisted, reviewed)",traffic,0.40540540540540543,0.6976744186046512,0.5128205128205128,43,74,ensemble_lr_svm_cost
+"real calls 50-517 (AI-assisted, reviewed)",general_update,0.12280701754385964,0.5833333333333334,0.2028985507246377,12,57,ensemble_lr_svm_cost
