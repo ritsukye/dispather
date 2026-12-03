@@ -116,6 +116,13 @@ and the consensus rules, recording the reason. Overall 23 decisions followed Cla
 kept in the reconciled files (`claude_codes`, `chatgpt_codes`, `chatgpt_reason`,
 `reconciled_from`, `reconciliation_reason`). **Nothing is marked human-approved.**
 
+**Final status (2026-12-03):** a project member (Divya) reviewed the reconciled
+classifications for both batches (50–283 and 284–517) and approved them at the batch level
+with no revisions. The final label set is `data/final_eval_v1/eval_labels_final_518.csv`.
+Calls 0–49 are independent manual consensus labels; **the remaining 468 are AI-assisted and
+human-reviewed, not independently manually annotated.** Per-call `review_status` in the
+approved copies records that batch approval; the original reconciled files are unchanged.
+
 The combined **provisional** 518-call set (`data/provisional_eval_v1/`) puts the 0–49
 consensus together with both reconciled batches. Only 50 of its rows are human-reviewed,
 so results on calls 50–517 must be reported as provisional; see that folder's README.

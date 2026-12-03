@@ -4,3 +4,4 @@ numpy>=1.24
 pyyaml>=6.0
 datasets>=2.14
 anthropic
+matplotlib>=3.7
